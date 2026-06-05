@@ -1,0 +1,501 @@
+query,truth
+Question: What is west of Collingwood Park - Redbank of Queensland in Australia and shares borders with it?,"New Chum of Queensland in Australia,Redbank Plains of Queensland in Australia,Riverview of Queensland in Australia"
+Question: What is southwest of Tantareni of Gorj in Romania and shares borders with it?,"Filiasi of Dolj in Romania,Butoiesti of Mehedinti in Romania"
+Question: What is west of Temoac of Morelos in Mexico and shares borders with it?,"Ayala of Morelos in Mexico,Jantetelco of Morelos in Mexico,Yecapixtla of Morelos in Mexico"
+Question: What is north of Lawson - Hazelbrook - Linden of New South Wales in Australia and shares borders with it?,"Blue Mountains - North of New South Wales in Australia,Springwood - Winmalee of New South Wales in Australia,Wentworth Falls of New South Wales in Australia"
+Question: What is in bounding box of Medani Al Kubra of Aj Jazirah in Sudan and shares borders with it?,"Janub Al Jazirah of Aj Jazirah in Sudan,Sharg Al Jazirah of Aj Jazirah in Sudan,Um Algura of Aj Jazirah in Sudan,Sharg Sennar of Sennar in Sudan"
+Question: What is southeast of Scotland of Missouri in United States of America and shares borders with it?,Robeson of North Carolina in United States of America
+Question: What is southeast of Pakan of Sarawak in Malaysia and shares borders with it?,"Julau of Sarawak in Malaysia,Sri Aman of Sarawak in Malaysia"
+Question: What is north of Purus of Ucayali in Peru and shares borders with it?,"Feijó of Acre in Brazil,Santa Rosa Do Purus of Acre in Brazil,Atalaya of Veraguas in Panama"
+Question: What is south of San Pedro Tlaquepaque of Jalisco in Mexico and shares borders with it?,"El Salto of Jalisco in Mexico,Tlajomulco De Zúñiga of Jalisco in Mexico,Tonalá of Chiapas in Mexico"
+Question: What is east of Samakkhixay District of Attapeu in Lao Peoples Democratic Republic and shares borders with it?,"Phouvong District of Attapeu in Lao Peoples Democratic Republic,Xaysetha District of Attapeu in Lao Peoples Democratic Republic,Lamarm District of Xekong in Lao Peoples Democratic Republic"
+Question: What is northeast of Florentino Ameghino of Buenos Aires in Argentina and shares borders with it?,"General Pinto of Buenos Aires in Argentina,Lincoln of Arkansas in United States of America"
+Question: What is northeast of Ariyalur of Tamil Nadu in India and shares borders with it?,Cuddalore of Tamil Nadu in India
+Question: What is in bounding box of Delijan of Markazi in Iran (Islamic Republic Of) and shares borders with it?,"Kashan of Isfahan in Iran (Islamic Republic Of),Shahinshahro Meymeh of Isfahan in Iran (Islamic Republic Of),Arak of Markazi in Iran (Islamic Republic Of),Ashtian of Markazi in Iran (Islamic Republic Of),Mahallat of Markazi in Iran (Islamic Republic Of),Qom of Qom in Iran (Islamic Republic Of)"
+Question: What is east of Mutsuzawa-Machi of Chiba in Japan and shares borders with it?,"Chosei-Mura of Chiba in Japan,Ichinomiya-Machi of Chiba in Japan,Isumi City of Chiba in Japan,Mobara City of Chiba in Japan"
+Question: What is northwest of Itá of Santa Catarina in Brazil and shares borders with it?,J Augusto Saldivar of Central in Paraguay
+Question: What is north of Kudus of Jawa Tengah in Indonesia and shares borders with it?,"Jepara of Jawa Tengah in Indonesia,Pati of Jawa Tengah in Indonesia"
+Question: What is east of Independenta of Calarasi in Romania and shares borders with it?,"Silistea of Braila in Romania,Branistea of Bistrita-Nasaud in Romania,Schela of Galati in Romania,Slobozia Conachi of Galati in Romania"
+Question: What is southeast of Bajestan of Razavi Khorasan in Iran (Islamic Republic Of) and shares borders with it?,Gonabad of Razavi Khorasan in Iran (Islamic Republic Of)
+Question: What is southeast of Atima of Santa Barbara in Honduras and shares borders with it?,"La Iguala of Lempira in Honduras,La Union of Antioquia in Colombia"
+Question: What is in bounding box of São Brás of Alagoas in Brazil and shares borders with it?,"Olho DÁgua Grande of Alagoas in Brazil,Porto Real Do Colégio of Alagoas in Brazil,Traipu of Alagoas in Brazil,Amparo Do São Francisco of Sergipe in Brazil,Canhoba of Sergipe in Brazil,Telha of Sergipe in Brazil"
+Question: What is southwest of Esan Central of Edo in Nigeria and shares borders with it?,"Esan West of Edo in Nigeria,Igueben of Edo in Nigeria"
+Question: What is south of Romulo Gallegos of Apure in Venezuela (Bolivarian Republic Of) and shares borders with it?,"Girardot of Aragua in Venezuela (Bolivarian Republic Of),Pao De San Juan Bautista of Cojedes in Venezuela (Bolivarian Republic Of),Ricaurte of Cojedes in Venezuela (Bolivarian Republic Of)"
+Question: What is south of Dom Bosco of Minas Gerais in Brazil and shares borders with it?,"Brasilândia De Minas of Minas Gerais in Brazil,Unaí of Minas Gerais in Brazil"
+Question: What is northeast of Malinaltepec of Guerrero in Mexico and shares borders with it?,Metlatónoc of Guerrero in Mexico
+Question: What is south of Mayo-Rey of Nord in Cameroon and shares borders with it?,"Ouham-Pendé of Yadé in Central African Republic,Mbéré of Adamaoua in Cameroon,Vina of Adamaoua in Cameroon"
+Question: What is west of Raggouba of Souk-Ahras in Algeria and shares borders with it?,"Khemissa of Souk-Ahras in Algeria,Oum El Adhaim of Souk-Ahras in Algeria,Sedrata of Souk-Ahras in Algeria"
+Question: What is northwest of Wishart of Queensland in Australia and shares borders with it?,"Mount Gravatt of Queensland in Australia,Upper Mount Gravatt of Queensland in Australia"
+Question: What is southeast of Carmo Do Paranaíba of Minas Gerais in Brazil and shares borders with it?,"Patos De Minas of Minas Gerais in Brazil,Tiros of Minas Gerais in Brazil"
+Question: What is west of Paschim Medinipur of West Bengal in India and shares borders with it?,"Balasore (Baleshwar) of Odisha in India,Bankura of West Bengal in India,Jhargram of West Bengal in India"
+Question: What is southwest of Nagekeo of Nusa Tenggara Timur in Indonesia and shares borders with it?,Ngada of Nusa Tenggara Timur in Indonesia
+Question: What is northeast of Tlacotepec De Mejía of Veracruz De Ignacio De La Llave in Mexico and shares borders with it?,"Comapa of Jutiapa in Guatemala,Puente Nacional of Santander in Colombia"
+Question: What is southwest of Luzinópolis of Tocantins in Brazil and shares borders with it?,Ananás of Tocantins in Brazil
+Question: What is south of Artur Nogueira of São Paulo in Brazil and shares borders with it?,"Cosmópolis of São Paulo in Brazil,Holambra of São Paulo in Brazil,Limeira of São Paulo in Brazil"
+Question: What is northeast of Baudh (Bauda) of Odisha in India and shares borders with it?,Anugul of Odisha in India
+Question: What is north of Balgowlah - Clontarf - Seaforth of New South Wales in Australia and shares borders with it?,"Forestville - Killarney Heights of New South Wales in Australia,Manly Vale - Allambie Heights of New South Wales in Australia"
+Question: What is west of Emurua Dikirr of Narok in Kenya and shares borders with it?,"Nyaribari Masaba of Kisii in Kenya,Kilgoris of Narok in Kenya"
+Question: What is east of Curry of New Mexico in United States of America and shares borders with it?,"Quay of New Mexico in United States of America,Bailey of Texas in United States of America,Deaf Smith of Texas in United States of America,Parmer of Texas in United States of America"
+Question: What is northeast of Yesilhisar of Kayseri in Türkiye and shares borders with it?,Incesu of Kayseri in Türkiye
+Question: What is north of Takko-Machi of Aomori in Japan and shares borders with it?,"Kazuno City of Akita in Japan,Sannohe-Machi of Aomori in Japan"
+Question: What is southeast of Höör of Skåne in Sweden and shares borders with it?,Hörby of Skåne in Sweden
+Question: What is east of NA73 of Río Negro in Uruguay and shares borders with it?,"NA60 of Río Negro in Uruguay,NA64 of Río Negro in Uruguay,NA90 of Soriano in Uruguay,NA96 of Soriano in Uruguay"
+Question: What is northwest of Limon of Colon in Honduras and shares borders with it?,Santa Rosa De Aguan of Colon in Honduras
+Question: What is south of Port Alexandria Police Department of Alexandria in Egypt and shares borders with it?,"Al Dikhila of Alexandria in Egypt,Mina Al-Basal of Alexandria in Egypt"
+Question: What is east of Kamchatka of Far Eastern Federal District in Russian Federation and shares borders with it?,"Chukot of Far Eastern Federal District in Russian Federation,Maga Buryatdan of Far Eastern Federal District in Russian Federation"
+Question: What is southeast of Medina of Minas Gerais in Brazil and shares borders with it?,"Paratebueno of Cundinamarca in Colombia,Cumaral of Meta in Colombia,Restrepo of Meta in Colombia"
+Question: What is southwest of Prasat Bakong of Siemreap in Cambodia and shares borders with it?,Under National Administration of Under National Administration in Cambodia
+Question: What is south of Al-Risafa of Baghdad in Iraq and shares borders with it?,"Al-Karkh of Baghdad in Iraq,Al-MadaIn of Baghdad in Iraq"
+Question: What is west of Walkerston - Eton of Queensland in Australia and shares borders with it?,"Broadsound - Nebo of Queensland in Australia,Pioneer Valley of Queensland in Australia,Seaforth - Calen of Queensland in Australia"
+Question: What is southwest of Mullaitivu of Northern in Sri Lanka and shares borders with it?,"Anuradhapura of North Central in Sri Lanka,Mannar of Northern in Sri Lanka,Vavuniya of Northern in Sri Lanka"
+Question: What is west of Cachoeira Do Sul of Rio Grande Do Sul in Brazil and shares borders with it?,"Caçapava Do Sul of Rio Grande Do Sul in Brazil,Restinga Sêca of Rio Grande Do Sul in Brazil,Santana Da Boa Vista of Rio Grande Do Sul in Brazil,São Sepé of Rio Grande Do Sul in Brazil"
+Question: What is southwest of Alma of Sibiu in Romania and shares borders with it?,"Brateiu of Sibiu in Romania,Darlos of Sibiu in Romania"
+Question: What is northeast of Gadag of Karnataka in India and shares borders with it?,"Bagalkot of Karnataka in India,Koppal of Karnataka in India"
+Question: What is southwest of Ivo of Ebonyi in Nigeria and shares borders with it?,"Bende of Abia in Nigeria,Isuikwato of Abia in Nigeria"
+Question: What is east of Gwer West of Benue in Nigeria and shares borders with it?,"Gwer East of Benue in Nigeria,Makurdi of Benue in Nigeria,Doma of Nassarawa in Nigeria"
+Question: What is in bounding box of Borabue of Maha Sarakham in Thailand and shares borders with it?,"Kosum Phisai of Maha Sarakham in Thailand,Kut Rang of Maha Sarakham in Thailand,Mueang Maha Sarakham of Maha Sarakham in Thailand,Na Chueak of Maha Sarakham in Thailand,Wapi Pathum of Maha Sarakham in Thailand"
+Question: What is west of Guadalupe of Piauí in Brazil and shares borders with it?,"Angostura of Antioquia in Colombia,Anori of Amazonas in Brazil,Campamento of Antioquia in Colombia,Carolina of Maranhão in Brazil,Gomez Plata of Antioquia in Colombia"
+Question: What is north of Marshall of Alabama in United States of America and shares borders with it?,"Bureau of Illinois in United States of America,Lasalle of Illinois in United States of America,Putnam of Florida in United States of America,Stark of Illinois in United States of America"
+Question: What is southeast of Ganganagar of Rajasthan in India and shares borders with it?,Bikaner of Rajasthan in India
+Question: What is north of Vara of Västra Götaland in Sweden and shares borders with it?,"Grästorp of Västra Götaland in Sweden,Lidköping of Västra Götaland in Sweden,Skara of Västra Götaland in Sweden"
+Question: What is in bounding box of Gryficki of Zachodniopomorskie in Poland and shares borders with it?,"Goleniowski of Zachodniopomorskie in Poland,Kamienski of Zachodniopomorskie in Poland,Kolobrzeski of Zachodniopomorskie in Poland,Lobeski of Zachodniopomorskie in Poland"
+Question: What is south of Madaras of Bihor in Romania and shares borders with it?,"Sarkadi Jaras of Bekes in Hungary,Husasau De Tinca of Bihor in Romania,Salonta of Bihor in Romania,Tinca of Bihor in Romania,Tulca of Bihor in Romania"
+Question: What is south of Socorro of São Paulo in Brazil and shares borders with it?,"Catron of New Mexico in United States of America,Lincoln of Arkansas in United States of America,Sierra of California in United States of America"
+Question: What is north of Zari of Balkh in Afghanistan and shares borders with it?,"Keshendeh of Balkh in Afghanistan,Sholgareh of Balkh in Afghanistan,Gosfandi of Sar-E-Pul in Afghanistan"
+Question: What is west of Burwood (Nsw) of New South Wales in Australia and shares borders with it?,"Concord - Mortlake - Cabarita of New South Wales in Australia,Croydon Park - Enfield of New South Wales in Australia,Strathfield - East of New South Wales in Australia"
+Question: What is southwest of Drouin of Victoria in Australia and shares borders with it?,"Koo Wee Rup of Victoria in Australia,Korumburra of Victoria in Australia"
+Question: What is east of Gruiu of Ilfov in Romania and shares borders with it?,"Gradistea of Braila in Romania,Nuci of Ilfov in Romania"
+Question: What is northwest of Khiri Rat Nikhom of Surat Thani in Thailand and shares borders with it?,"Ban Ta Khun of Surat Thani in Thailand,Vibhavadi of Surat Thani in Thailand"
+Question: What is south of Contepec of Michoacán De Ocampo in Mexico and shares borders with it?,"El Oro of Durango in Mexico,Temascalcingo of México in Mexico,Maravatío of Michoacán De Ocampo in Mexico,Tlalpujahua of Michoacán De Ocampo in Mexico"
+Question: What is northeast of Selcuklu of Konya in Türkiye and shares borders with it?,Altinekin of Konya in Türkiye
+Question: What is north of Trajano De Moraes of Rio De Janeiro in Brazil and shares borders with it?,"Cordeiro of Rio De Janeiro in Brazil,Macuco of Rio De Janeiro in Brazil,Santa Maria Madalena of Rio De Janeiro in Brazil,São Sebastião Do Alto of Rio De Janeiro in Brazil"
+Question: What is west of Riche FondNew Village of Dennery in Saint Lucia and shares borders with it?,"Grande Ravine of Dennery in Saint Lucia,Riche Fond of Dennery in Saint Lucia,Riche FondLa Belle Vie of Dennery in Saint Lucia"
+Question: What is northeast of Merewether - The Junction of New South Wales in Australia and shares borders with it?,Newcastle - Cooks Hill of New South Wales in Australia
+Question: What is west of Merahna of Souk-Ahras in Algeria and shares borders with it?,"Quillen of Souk-Ahras in Algeria,Taoura of Souk-Ahras in Algeria,Zaarouria of Souk-Ahras in Algeria"
+Question: What is southwest of El Copey of Cesar in Colombia and shares borders with it?,Sabanas De San Angel of Magdalena in Colombia
+Question: What is southwest of Jindalee - Mount Ommaney of Queensland in Australia and shares borders with it?,"Middle Park - Jamboree Heights of Queensland in Australia,Westlake of Queensland in Australia"
+Question: What is south of Barra Do Rio Azul of Rio Grande Do Sul in Brazil and shares borders with it?,"Aratiba of Rio Grande Do Sul in Brazil,Barão De Cotegipe of Rio Grande Do Sul in Brazil"
+Question: What is southwest of Chalan of Sucre in Colombia and shares borders with it?,Coloso of Sucre in Colombia
+Question: What is north of Tynaarlo of Drenthe in Netherlands (Kingdom of the) and shares borders with it?,"Noordenveld of Drenthe in Netherlands (Kingdom of the),Groningen of Saramacca in Suriname,Midden-Groningen of Groningen in Netherlands (Kingdom of the)"
+Question: What is northeast of Guidjel of Setif in Algeria and shares borders with it?,Ouled Sabor of Setif in Algeria
+Question: What is east of Ras El Ma of Sidi Bel Abbes in Algeria and shares borders with it?,"Oued Sbaa of Sidi Bel Abbes in Algeria,Redjem Demmouche of Sidi Bel Abbes in Algeria"
+Question: What is west of Division No 20 of Manitoba in Canada and shares borders with it?,"Division No 19 of Alberta in Canada,Division No  9 of Alberta in Canada,Division No 14 of Alberta in Canada"
+Question: What is southeast of Kiel of Schleswig-Holstein in Germany and shares borders with it?,Plön of Schleswig-Holstein in Germany
+Question: What is north of Lalor Park - Kings Langley of New South Wales in Australia and shares borders with it?,"Baulkham Hills (West) - Bella Vista of New South Wales in Australia,Blacktown (East) - Kings Park of New South Wales in Australia,Glenwood of New South Wales in Australia"
+Question: What is northwest of Alto Alegre of Rio Grande Do Sul in Brazil and shares borders with it?,Braúna of São Paulo in Brazil
+Question: What is west of Abshaway of Fayoum in Egypt and shares borders with it?,"Atsa of Fayoum in Egypt,Yousef El Sadeq of Fayoum in Egypt,Zemam Out of Alexandria in Egypt"
+Question: What is north of Témiscouata of Quebec  Québec in Canada and shares borders with it?,"Les Basques of Quebec  Québec in Canada,Rimouski-Neigette of Quebec  Québec in Canada,Rivière-Du-Loup of Quebec  Québec in Canada"
+Question: What is east of San Miguel Mixtepec of Oaxaca in Mexico and shares borders with it?,"Ayoquezco De Aldama of Oaxaca in Mexico,Santa Ana Tlapacoyan of Oaxaca in Mexico,Santa Cruz Mixtepec of Oaxaca in Mexico,Villa Sola De Vega of Oaxaca in Mexico"
+Question: What is southwest of Lunca of Bihor in Romania and shares borders with it?,Moneasa of Arad in Romania
+Question: What is northeast of Mihai Bravu of Giurgiu in Romania and shares borders with it?,Comana of Brasov in Romania
+Question: What is southwest of Kent of New Brunswick  Nouveau-Brunswick in Canada and shares borders with it?,"Northumberland of New Brunswick  Nouveau-Brunswick in Canada,Queens of New Brunswick  Nouveau-Brunswick in Canada,Westmorland of New Brunswick  Nouveau-Brunswick in Canada"
+Question: What is northeast of Escambia of Alabama in United States of America and shares borders with it?,"Baldwin of Alabama in United States of America,Escambia of Alabama in United States of America,Santa Rosa of Rio Grande Do Sul in Brazil"
+Question: What is southeast of Satuipaitea of Satupaitea in Samoa and shares borders with it?,"Faasaleleaga I of Faasaleleage in Samoa,Palauli East of Palauli in Samoa,Palauli Le Falefa of Palauli in Samoa"
+Question: What is in bounding box of Morales of Bolivar in Colombia and shares borders with it?,"Buenos Aires of Pernambuco in Brazil,Cajibio of Cauca in Colombia,Caldono of Cauca in Colombia,El Tambo of Cauca in Colombia,Lopez De Micay of Cauca in Colombia,Piendamo - Tunia of Cauca in Colombia,Suarez of Cauca in Colombia"
+Question: What is northeast of Lillehammer of Innlandet in Norway and shares borders with it?,"Øyer of Innlandet in Norway,Ringsaker of Innlandet in Norway"
+Question: What is southwest of Asaminami-Ku of Hiroshima in Japan and shares borders with it?,Saeki-Ku of Hiroshima in Japan
+Question: What is west of Xanakharm District of Vientiane in Lao Peoples Democratic Republic and shares borders with it?,"Kenethao District of Xaignabouly in Lao Peoples Democratic Republic,Parklai District of Xaignabouly in Lao Peoples Democratic Republic"
+Question: What is west of Kolski of Wielkopolskie in Poland and shares borders with it?,"Radziejowski of Kujawsko-Pomorskie in Poland,Koninski of Wielkopolskie in Poland,Turecki of Wielkopolskie in Poland"
+Question: What is south of Hillsdale of Michigan in United States of America and shares borders with it?,"Steuben of Indiana in United States of America,Fulton of Arkansas in United States of America,Williams of North Dakota in United States of America"
+Question: What is north of Happy Valley of South Australia in Australia and shares borders with it?,"Aberfoyle Park of South Australia in Australia,Clarendon of South Carolina in United States of America,Happy Valley Reservoir of South Australia in Australia,Sheidow Park - Trott Park of South Australia in Australia"
+Question: What is south of San Sebastián Ixcapa of Oaxaca in Mexico and shares borders with it?,"San Miguel Tlacamama of Oaxaca in Mexico,San Pedro Jicayán of Oaxaca in Mexico,Santiago Llano Grande of Oaxaca in Mexico,Santiago Pinotepa Nacional of Oaxaca in Mexico"
+Question: What is north of Naka-Ku of Aichi in Japan and shares borders with it?,"Higashi-Ku of Aichi in Japan,Kita-Ku of Aichi in Japan"
+Question: What is south of Bungo of Uíge in Angola and shares borders with it?,"Kerinci of Jambi in Indonesia,Merangin of Jambi in Indonesia,Tebo of Jambi in Indonesia"
+Question: What is southeast of Gaurela-Pendra-Marwahi of Chhattisgarh in India and shares borders with it?,"Bilaspur of Chhattisgarh in India,Korba of Chhattisgarh in India"
+Question: What is in bounding box of Lawrence of Alabama in United States of America and shares borders with it?,"Greene of Alabama in United States of America,Jackson of Alabama in United States of America,Martin of Choiseul in Saint Lucia,Monroe of Alabama in United States of America,Orange of California in United States of America,Washington of Alabama in United States of America"
+Question: What is east of Barro Duro of Piauí in Brazil and shares borders with it?,Passagem Franca Do Piauí of Piauí in Brazil
+Question: What is in bounding box of Boa Vista Do Tupim of Bahia in Brazil and shares borders with it?,"Iaçu of Bahia in Brazil,Ibiquera of Bahia in Brazil,Itaberaba of Bahia in Brazil,Itaeté of Bahia in Brazil,Lajedinho of Bahia in Brazil,Marcionílio Souza of Bahia in Brazil,Nova Redenção of Bahia in Brazil,Ruy Barbosa of Bahia in Brazil"
+Question: What is in bounding box of Summit of Colorado in United States of America and shares borders with it?,"Clear Creek of Colorado in United States of America,Eagle of Colorado in United States of America,Grand of Colorado in United States of America,Lake of California in United States of America,Park of Colorado in United States of America"
+Question: What is southwest of Bener Meriah of Aceh in Indonesia and shares borders with it?,Aceh Tengah of Aceh in Indonesia
+Question: What is northeast of Nagpur of Maharashtra in India and shares borders with it?,"Balaghat of Madhya Pradesh in India,Seoni of Madhya Pradesh in India"
+Question: What is northwest of Guinope of El Paraiso in Honduras and shares borders with it?,"Maraita of Francisco Morazan in Honduras,San Antonio De Oriente of Francisco Morazan in Honduras"
+Question: What is in bounding box of Ad Durayhimi of Al Hodeidah in Yemen and shares borders with it?,"Al Hali of Al Hodeidah in Yemen,Al Hawak of Al Hodeidah in Yemen,Al MarawiAh of Al Hodeidah in Yemen,As Sukhnah of Al Hodeidah in Yemen,Bayt Al Faqiah of Al Hodeidah in Yemen"
+Question: What is north of Sonneberg of Thüringen in Germany and shares borders with it?,"Hildburghausen of Thüringen in Germany,Saalfeld-Rudolstadt of Thüringen in Germany"
+Question: What is north of San Pedro Zacapa of Santa Barbara in Honduras and shares borders with it?,"Taulabe of Comayagua in Honduras,Santa Cruz De Yojoa of Cortes in Honduras,Concepcion Del Sur of Santa Barbara in Honduras,Las Vegas of Santa Barbara in Honduras"
+Question: What is southeast of Filipestii De Padure of Prahova in Romania and shares borders with it?,Filipestii De Targ of Prahova in Romania
+Question: What is northwest of Ludewa of Njombe in United Republic of Tanzania and shares borders with it?,"Kyela of Mbeya in United Republic of Tanzania,Makete of Njombe in United Republic of Tanzania,Waterbody of Mairie De Bujumbura in Burundi"
+Question: What is east of Banteay Meas of Kampot in Cambodia and shares borders with it?,"Angkor Chey of Kampot in Cambodia,Kiri Vong of Takeo in Cambodia,Giang Thanh of Kien Giang in Viet Nam"
+Question: What is west of Cautín of Región De La Araucanía in Chile and shares borders with it?,"Valdivia of Región De Los Ríos in Chile,Arauco of La Rioja in Argentina"
+Question: What is east of Sinazongwe of Southern in Zambia and shares borders with it?,"Gwembe of Southern in Zambia,Waterbody of Mairie De Bujumbura in Burundi,Binga of Matebeleland North in Zimbabwe,Hwange of Matebeleland North in Zimbabwe"
+Question: What is northwest of Jiayuguan of Gansu Province in China and shares borders with it?,Jiuquan of Gansu Province in China
+Question: What is west of Jabal Habashy of TaIz in Yemen and shares borders with it?,"Al MaAfer of TaIz in Yemen,Maqbanah of TaIz in Yemen"
+Question: What is southeast of Wau of Western Bahr El Ghazal in South Sudan and shares borders with it?,Nagero of Western Equatoria in South Sudan
+Question: What is west of Shivamogga of Karnataka in India and shares borders with it?,"Udupi of Karnataka in India,Uttara  Kannada of Karnataka in India"
+Question: What is southeast of Mongua of Boyaca in Colombia and shares borders with it?,"Labranzagrande of Boyaca in Colombia,Pisba of Boyaca in Colombia"
+Question: What is northwest of Radesti of Alba in Romania and shares borders with it?,Aiud of Alba in Romania
+Question: What is west of Jackson of Alabama in United States of America and shares borders with it?,"Randolph of Alabama in United States of America,Perry of Alabama in United States of America"
+Question: What is southwest of Taishi-Cho of Hyōgo in Japan and shares borders with it?,"Himeji City of Hyōgo in Japan,Tatsuno City of Hyōgo in Japan"
+Question: What is northeast of La Unión of Cartago in Costa Rica and shares borders with it?,"Gualán of Zacapa in Guatemala,Copan Ruinas of Copan in Honduras"
+Question: What is southwest of Trancas of Tucumán in Argentina and shares borders with it?,"Tafí Del Valle of Tucumán in Argentina,Tafí Viejo of Tucumán in Argentina"
+Question: What is northwest of Guertoufa of Tiaret in Algeria and shares borders with it?,Rahouia of Tiaret in Algeria
+Question: What is in bounding box of Hammam Sousse of Sousse in Tunisia and shares borders with it?,"Akouda of Sousse in Tunisia,Kalaâ Seghira of Sousse in Tunisia,Sousse Jawhara of Sousse in Tunisia,Sousse Medina of Sousse in Tunisia"
+Question: What is northwest of Cherkaskyi of Cherkaska in Ukraine and shares borders with it?,"Boryspilskyi of Kyivska in Ukraine,Obukhivskyi of Kyivska in Ukraine"
+Question: What is north of Jataizinho of Paraná in Brazil and shares borders with it?,"Ibiporã of Paraná in Brazil,Rancho Alegre of Paraná in Brazil,Uraí of Paraná in Brazil"
+Question: What is east of Usa City of Ōita in Japan and shares borders with it?,"Beppu City of Ōita in Japan,Bungotakada City of Ōita in Japan,Hiji-Machi of Ōita in Japan,Kitsuki City of Ōita in Japan,Yufu City of Ōita in Japan"
+Question: What is in bounding box of Riacho Dos Cavalos of Paraíba in Brazil and shares borders with it?,"Catolé Do Rocha of Paraíba in Brazil,Jericó of Paraíba in Brazil,Mato Grosso of Paraíba in Brazil,Paulista of Paraíba in Brazil,São Bento of Maranhão in Brazil"
+Question: What is southwest of Floresta of Paraná in Brazil and shares borders with it?,Rodelas of Bahia in Brazil
+Question: What is south of Hagen of Nordrhein-Westfalen in Germany and shares borders with it?,"Ennepe-Ruhr-Kreis of Nordrhein-Westfalen in Germany,Märkischer Kreis of Nordrhein-Westfalen in Germany"
+Question: What is southwest of Bombarral of Leiria in Portugal and shares borders with it?,Lourinhã of Lisboa in Portugal
+Question: What is northwest of Samaniego of Narino in Colombia and shares borders with it?,Barbacoas of Narino in Colombia
+Question: What is northwest of Fayzabad of Badakhshan in Afghanistan and shares borders with it?,Yaftal-E-Sufla of Badakhshan in Afghanistan
+Question: What is southwest of Bangkok Yai of Bangkok in Thailand and shares borders with it?,Phasi Charoen of Bangkok in Thailand
+Question: What is east of Torsås of Kalmar in Sweden and shares borders with it?,Kalmar of Kalmar in Sweden
+Question: What is northwest of Garum Mallam of Kano in Nigeria and shares borders with it?,Madobi of Kano in Nigeria
+Question: What is northwest of Bassikounou of Hodh Ech Chargi in Mauritania and shares borders with it?,"NBeiket Lehwach of Hodh Ech Chargi in Mauritania,Nema of Hodh Ech Chargi in Mauritania"
+Question: What is southeast of Parincea of Bacau in Romania and shares borders with it?,Vultureni of Bacau in Romania
+Question: What is north of Juja of Kiambu in Kenya and shares borders with it?,"Gatundu North of Kiambu in Kenya,Gatundu South of Kiambu in Kenya,Githunguri of Kiambu in Kenya,Thika Town of Kiambu in Kenya"
+Question: What is northwest of Caracoli of Antioquia in Colombia and shares borders with it?,"Maceo of Antioquia in Colombia,San Roque of Corrientes in Argentina"
+Question: What is northeast of Marka of Amman in Jordan and shares borders with it?,"Sahab of Amman in Jordan,Zarqa of Zarqa in Jordan"
+Question: What is south of Metsi-Maholo of Mafeteng in Lesotho and shares borders with it?,"MamantsO of Mafeteng in Lesotho,Qibing of Mafeteng in Lesotho,Tsana-Talana of Mafeteng in Lesotho,Mangaung of Free State in South Africa"
+Question: What is south of Lomma of Skåne in Sweden and shares borders with it?,"Burlöv of Skåne in Sweden,Lund of Rogaland in Norway,Staffanstorp of Skåne in Sweden"
+Question: What is east of Ba Vi of Ha Noi in Viet Nam and shares borders with it?,"Son Tay of Ha Noi in Viet Nam,Thach That of Ha Noi in Viet Nam,Vinh Tuong of Vinh Phuc in Viet Nam"
+Question: What is south of Lagos Island of Lagos in Nigeria and shares borders with it?,"Amuwo-Odofin of Lagos in Nigeria,Apapa of Lagos in Nigeria,Eti-Osa of Lagos in Nigeria"
+Question: What is south of Rai Coast District of Madang Province in Papua New Guinea and shares borders with it?,"Kabwum District of Morobe Province in Papua New Guinea,Markham District of Morobe Province in Papua New Guinea,TawaeSiassi District of Morobe Province in Papua New Guinea"
+Question: What is north of Cabarrus of North Carolina in United States of America and shares borders with it?,"Iredell of North Carolina in United States of America,Mecklenburg of North Carolina in United States of America,Rowan of Kentucky in United States of America"
+Question: What is in bounding box of Nyorken of Maryland in Liberia and shares borders with it?,"Gwelekpoken of Maryland in Liberia,Karluway 1 of Maryland in Liberia,Nyenebo of River Gee in Liberia,Potupo of River Gee in Liberia,Sarbo of River Gee in Liberia,Tuobo of River Gee in Liberia"
+Question: What is southeast of Juan E OLeary of Alto Paraná in Paraguay and shares borders with it?,San Cristobal of Tachira in Venezuela (Bolivarian Republic Of)
+Question: What is west of Masaka of Central in Uganda and shares borders with it?,"Bukomansimbi of Central in Uganda,Kalungu of Central in Uganda,Kyotera of Central in Uganda,Lwengo of Central in Uganda,Waterbody of Mairie De Bujumbura in Burundi"
+Question: What is northeast of Ahuachapán Centro of Ahuachapán in El Salvador and shares borders with it?,Ahuachapán Norte of Ahuachapán in El Salvador
+Question: What is in bounding box of Ludhiana of Punjab in India and shares borders with it?,"Barnala of Punjab in India,Fatehgarh Sahib of Punjab in India,Jalandhar of Punjab in India,Moga of Punjab in India,Rupnagar of Punjab in India,Sangrur of Punjab in India,Shahid Bhagat Singh Nagar of Punjab in India"
+Question: What is southwest of Thong Saen Khan of Uttaradit in Thailand and shares borders with it?,Phichai of Uttaradit in Thailand
+Question: What is northeast of Nong Ruea of Khon Kaen in Thailand and shares borders with it?,"Ban Fang of Khon Kaen in Thailand,Phu Wiang of Khon Kaen in Thailand,Ubolratana of Khon Kaen in Thailand"
+Question: What is south of Kaoh Nheaek of Mondul Kiri in Cambodia and shares borders with it?,"Sambour of Kratie in Cambodia,Pech Chreada of Mondul Kiri in Cambodia"
+Question: What is northeast of Tacaratu of Pernambuco in Brazil and shares borders with it?,"Floresta of Paraná in Brazil,Inajá of Paraná in Brazil"
+Question: What is southwest of Tanintharyi of Region in Myanmar and shares borders with it?,Kra Buri of Ranong in Thailand
+Question: What is east of Prata of Minas Gerais in Brazil and shares borders with it?,"Uberlândia of Minas Gerais in Brazil,Veríssimo of Minas Gerais in Brazil"
+Question: What is south of Timrå of Västernorrland in Sweden and shares borders with it?,"Härnösand of Västernorrland in Sweden,Sundsvall of Västernorrland in Sweden"
+Question: What is southeast of Laramie of Wyoming in United States of America and shares borders with it?,Weld of Colorado in United States of America
+Question: What is west of Taskopru of Kastamonu in Türkiye and shares borders with it?,"Devrekani of Kastamonu in Türkiye,Kastamonu of Kastamonu in Türkiye,Tosya of Kastamonu in Türkiye"
+Question: What is northwest of San Dionisio Ocotepec of Oaxaca in Mexico and shares borders with it?,"Santiago Matatlán of Oaxaca in Mexico,Tlacolula De Matamoros of Oaxaca in Mexico"
+Question: What is southwest of Embu Das Artes of São Paulo in Brazil and shares borders with it?,"Cotia of São Paulo in Brazil,Itapecerica Da Serra of São Paulo in Brazil"
+Question: What is north of Ourizona of Paraná in Brazil and shares borders with it?,"Mandaguaçu of Paraná in Brazil,Presidente Castelo Branco of Paraná in Brazil,São Jorge Do Ivaí of Paraná in Brazil"
+Question: What is southwest of Builsa South of Upper East in Ghana and shares borders with it?,"Mamprugu Moagduri of Northern in Ghana,Sissala East of Upper West in Ghana"
+Question: What is north of Avram Iancu of Alba in Romania and shares borders with it?,"Sarkadi Jaras of Bekes in Hungary,Ciumeghiu of Bihor in Romania"
+Question: What is south of Nay Pyi Taw of Union Territory in Myanmar and shares borders with it?,"Bago (East) of Region in Myanmar,Magway of Region in Myanmar,Kayin of State in Myanmar,Shan (South) of State in Myanmar"
+Question: What is north of Bintulu of Sarawak in Malaysia and shares borders with it?,"Marudi of Sarawak in Malaysia,Miri of Sarawak in Malaysia"
+Question: What is southeast of Min Buri of Bangkok in Thailand and shares borders with it?,"Lat Krabang of Bangkok in Thailand,Nong Chok of Bangkok in Thailand"
+Question: What is southeast of Kayanza of Kayanza in Burundi and shares borders with it?,Gatara of Kayanza in Burundi
+Question: What is in bounding box of Krok Phra of Nakhon Sawan in Thailand and shares borders with it?,"Lat Yao of Nakhon Sawan in Thailand,Mueang Nakhon Sawan of Nakhon Sawan in Thailand,Phayuha Khiri of Nakhon Sawan in Thailand,Mueang Uthai Thani of Uthai Thani in Thailand,Sawang Arom of Uthai Thani in Thailand,Thap Than of Uthai Thani in Thailand"
+Question: What is east of Tama City of Tokyo in Japan and shares borders with it?,"Asao-Ku of Kanagawa in Japan,Fuchu City of Hiroshima in Japan,Hachioji City of Tokyo in Japan,Hino City of Tokyo in Japan,Inagi City of Tokyo in Japan,Machida City of Tokyo in Japan"
+Question: What is south of Garraway of Grand Kru in Liberia and shares borders with it?,"Harper of Maryland in Liberia,PleeboSodoken of Maryland in Liberia"
+Question: What is northwest of Samara District of East Kazakhstan Region in Kazakhstan and shares borders with it?,Ulan District of East Kazakhstan Region in Kazakhstan
+Question: What is east of Santa Catarina Yosonotú of Oaxaca in Mexico and shares borders with it?,"Chalcatongo De Hidalgo of Oaxaca in Mexico,San Miguel El Grande of Oaxaca in Mexico"
+Question: What is east of Tochtepec of Puebla in Mexico and shares borders with it?,"San Salvador Huixcolotla of Puebla in Mexico,Tecamachalco of Puebla in Mexico,Xochitlán Todos Santos of Puebla in Mexico"
+Question: What is northeast of Chester of Pennsylvania in United States of America and shares borders with it?,"Berks of Pennsylvania in United States of America,Delaware of Indiana in United States of America,Montgomery of Alabama in United States of America"
+Question: What is east of Graniceri of Arad in Romania and shares borders with it?,"Gyulai Jaras of Bekes in Hungary,Pilu of Arad in Romania,Socodor of Arad in Romania"
+Question: What is northeast of Semey of Abay Region in Kazakhstan and shares borders with it?,Borodulikha District of Abay Region in Kazakhstan
+Question: What is in bounding box of Hueypoxtla of México in Mexico and shares borders with it?,"Ajacuba of Hidalgo in Mexico,San Agustín Tlaxiaca of Hidalgo in Mexico,Tizayuca of Hidalgo in Mexico,Tolcayuca of Hidalgo in Mexico,Apaxco of México in Mexico,Tequixquiac of México in Mexico,Zumpango of México in Mexico"
+Question: What is east of Kapenguria of West Pokot in Kenya and shares borders with it?,"Marakwet West of Elgeyo-Marakwet in Kenya,Turkana South of Turkana in Kenya,Pokot South of West Pokot in Kenya,Sigor of West Pokot in Kenya"
+Question: What is northeast of Keilor East of Victoria in Australia and shares borders with it?,"Airport West of Victoria in Australia,Keilor of Victoria in Australia"
+Question: What is southwest of Rejiche of Mahdia in Tunisia and shares borders with it?,"Ksour Essef of Mahdia in Tunisia,Mahdia of Tiaret in Algeria"
+Question: What is in bounding box of Calhoun of Alabama in United States of America and shares borders with it?,"Barry of Michigan in United States of America,Branch of Michigan in United States of America,Eaton of Michigan in United States of America,Hillsdale of Michigan in United States of America,Jackson of Alabama in United States of America,Kalamazoo of Michigan in United States of America,St Joseph of Indiana in United States of America"
+Question: What is southeast of Giurgiu of Giurgiu in Romania and shares borders with it?,Ruse of Ruse in Bulgaria
+Question: What is west of Makurdi of Benue in Nigeria and shares borders with it?,"Guma of Punakha in Bhutan,Gwer East of Benue in Nigeria,Gwer West of Benue in Nigeria,Doma of Nassarawa in Nigeria"
+Question: What is northwest of Lockridge - Kiara of Western Australia in Australia and shares borders with it?,Beechboro of Western Australia in Australia
+Question: What is southwest of Chinda of Santa Barbara in Honduras and shares borders with it?,"Ilama of Santa Barbara in Honduras,Trinidad of Casanare in Colombia"
+Question: What is in bounding box of Velsen of Noord-Holland in Netherlands (Kingdom of the) and shares borders with it?,"Beverwijk of Noord-Holland in Netherlands (Kingdom of the),Bloemendaal of Noord-Holland in Netherlands (Kingdom of the),Haarlem of Noord-Holland in Netherlands (Kingdom of the),Haarlemmermeer of Noord-Holland in Netherlands (Kingdom of the),Zaanstad of Noord-Holland in Netherlands (Kingdom of the)"
+Question: What is southwest of Takua Pa of Phangnga in Thailand and shares borders with it?,"Kapong of Phangnga in Thailand,Khura Buri of Phangnga in Thailand,Thai Mueang of Phangnga in Thailand"
+Question: What is west of King of Texas in United States of America and shares borders with it?,"Cottle of Texas in United States of America,Dickens of Texas in United States of America,Kent of New Brunswick  Nouveau-Brunswick in Canada,Motley of Texas in United States of America,Stonewall of Texas in United States of America"
+Question: What is southeast of Asahi-Mura of Nagano in Japan and shares borders with it?,"Matsumoto City of Nagano in Japan,Shiojiri City of Nagano in Japan"
+Question: What is southeast of Ouyoun El Assafir of Batna in Algeria and shares borders with it?,"Oued Taga of Batna in Algeria,Timgad of Batna in Algeria"
+Question: What is northeast of Estremoz of Évora in Portugal and shares borders with it?,Monforte of Portalegre in Portugal
+Question: What is in bounding box of Yola South of Adamawa in Nigeria and shares borders with it?,"Girei of Adamawa in Nigeria,Yola North of Adamawa in Nigeria"
+Question: What is northwest of Agrigento of Sicilia in Italy and shares borders with it?,"Caltanissetta of Sicilia in Italy,Palermo of Huila in Colombia,Trapani of Sicilia in Italy"
+Question: What is east of Tuek Phos of Kampong Chhnang in Cambodia and shares borders with it?,"Baribour of Kampong Chhnang in Cambodia,Kampong Tralach of Kampong Chhnang in Cambodia,Rolea BIer of Kampong Chhnang in Cambodia,Sameakki Mean Chey of Kampong Chhnang in Cambodia"
+Question: What is southeast of Hauraki District of Waikato Region in New Zealand and shares borders with it?,"Western Bay Of Plenty District of Bay of Plenty Region in New Zealand,Matamata-Piako District of Waikato Region in New Zealand,Thames-Coromandel District of Waikato Region in New Zealand,Waikato District of Waikato Region in New Zealand"
+Question: What is southeast of São Marcos of Rio Grande Do Sul in Brazil and shares borders with it?,Caxias Do Sul of Rio Grande Do Sul in Brazil
+Question: What is northeast of Phillips of Arkansas in United States of America and shares borders with it?,"Lee of Alabama in United States of America,Tunica of Mississippi in United States of America"
+Question: What is southeast of El Mehara of El Bayadh in Algeria and shares borders with it?,El Abiodh Sidi Cheikh of El Bayadh in Algeria
+Question: What is northeast of Eirunepé of Amazonas in Brazil and shares borders with it?,"Tarauacá of Acre in Brazil,Benjamin Constant of Amazonas in Brazil,Envira of Amazonas in Brazil,Ipixuna of Amazonas in Brazil,Itamarati of Amazonas in Brazil,Jutaí of Amazonas in Brazil"
+Question: What is north of Grant of Arkansas in United States of America and shares borders with it?,"Garrett of Maryland in United States of America,Mineral of Colorado in United States of America,Preston of West Virginia in United States of America"
+Question: What is east of Todiresti of Iasi in Romania and shares borders with it?,"Darmanesti of Arges in Romania,Scheia of Iasi in Romania,Stroiesti of Suceava in Romania"
+Question: What is southwest of Kaithal of Haryana in India and shares borders with it?,Jind of Haryana in India
+Question: What is north of São João Do Arraial of Piauí in Brazil and shares borders with it?,"Campo Largo Do Piauí of Piauí in Brazil,Esperantina of Piauí in Brazil,Luzilândia of Piauí in Brazil,Matias Olímpio of Piauí in Brazil,Morro Do Chapéu Do Piauí of Piauí in Brazil"
+Question: What is northwest of Wandsworth of England in United Kingdom of Great Britain and Northern Ireland and shares borders with it?,Richmond Upon Thames of England in United Kingdom of Great Britain and Northern Ireland
+Question: What is in bounding box of Lhasa of Tibet Autonomous Region in China and shares borders with it?,"Lhoka of Tibet Autonomous Region in China,Nagqu Prefecture of Tibet Autonomous Region in China,Nyingchi of Tibet Autonomous Region in China,Xigazê of Tibet Autonomous Region in China"
+Question: What is west of Šmarje Pri Jelšah of Savinjska in Slovenia and shares borders with it?,"Šentjur of Savinjska in Slovenia,Slovenske Konjice of Savinjska in Slovenia"
+Question: What is northwest of Brome-Missisquoi of Quebec  Québec in Canada and shares borders with it?,"Le Haut-Richelieu of Quebec  Québec in Canada,Rouville of Quebec  Québec in Canada"
+Question: What is northeast of Sultandagi of Afyonkarahisar in Türkiye and shares borders with it?,"Emirdag of Afyonkarahisar in Türkiye,Yunak of Konya in Türkiye"
+Question: What is east of Itambé Do Mato Dentro of Minas Gerais in Brazil and shares borders with it?,"Itabira of Minas Gerais in Brazil,Passabém of Minas Gerais in Brazil,Santa Maria De Itabira of Minas Gerais in Brazil,São Sebastião Do Rio Preto of Minas Gerais in Brazil"
+Question: What is west of Kismaayo of Lower Juba in Somalia and shares borders with it?,"Afmadow of Lower Juba in Somalia,Badhaadhe of Lower Juba in Somalia"
+Question: What is south of Diorama of Goiás in Brazil and shares borders with it?,"Arenópolis of Goiás in Brazil,Iporá of Goiás in Brazil"
+Question: What is northeast of Deta of Timis in Romania and shares borders with it?,"Birda of Timis in Romania,Voiteg of Timis in Romania"
+Question: What is east of Acatlán of Hidalgo in Mexico and shares borders with it?,"Chiconquiaco of Veracruz De Ignacio De La Llave in Mexico,Naolinco of Veracruz De Ignacio De La Llave in Mexico,Tepetlán of Veracruz De Ignacio De La Llave in Mexico"
+Question: What is in bounding box of Korba of Chhattisgarh in India and shares borders with it?,"Beni Khalled of Nabeul in Tunisia,Beni Khiar of Nabeul in Tunisia,El Mida of Nabeul in Tunisia,Menzel Bouzelfa of Nabeul in Tunisia"
+Question: What is in bounding box of Agam of Sumatera Barat in Indonesia and shares borders with it?,"Kota Bukittinggi of Sumatera Barat in Indonesia,Lima Puluh Kota of Sumatera Barat in Indonesia,Padang Pariaman of Sumatera Barat in Indonesia,Pasaman of Sumatera Barat in Indonesia,Pasaman Barat of Sumatera Barat in Indonesia,Tanah Datar of Sumatera Barat in Indonesia"
+Question: What is east of Terjola of Imereti in Georgia and shares borders with it?,"Chiatura of Imereti in Georgia,Zestaponi of Imereti in Georgia"
+Question: What is northwest of San Antonio De Flores of Choluteca in Honduras and shares borders with it?,"Pespire of Choluteca in Honduras,La Venta of Francisco Morazan in Honduras"
+Question: What is northeast of Tubarjal of Al Jawf in Saudi Arabia and shares borders with it?,"Dawamat Al Jandal of Al Jawf in Saudi Arabia,Turayf of Northern Borders in Saudi Arabia"
+Question: What is northeast of Abak of Akwa Lbom in Nigeria and shares borders with it?,Ikono of Akwa Lbom in Nigeria
+Question: What is north of Erina - Green Point of New South Wales in Australia and shares borders with it?,"Chittaway Bay - Tumbi Umbi of New South Wales in Australia,Niagara Park - Lisarow of New South Wales in Australia,Wamberal - Forresters Beach of New South Wales in Australia"
+Question: What is southwest of Gobernador Dupuy of San Luis in Argentina and shares borders with it?,Chalileo of La Pampa in Argentina
+Question: What is east of Mesudiye of Ordu in Türkiye and shares borders with it?,"Bulancak of Giresun in Türkiye,Kabaduz of Ordu in Türkiye,Koyulhisar of Sivas in Türkiye"
+Question: What is west of Santa María Peñoles of Oaxaca in Mexico and shares borders with it?,"San Antonio Huitepec of Oaxaca in Mexico,San Juan Tamazola of Oaxaca in Mexico,Santo Domingo Nuxaá of Oaxaca in Mexico"
+Question: What is north of Nandaime of Granada in Nicaragua and shares borders with it?,"La Paz De Carazo of Carazo in Nicaragua,Santa Teresa of Espírito Santo in Brazil,Diria of Granada in Nicaragua,Diriomo of Granada in Nicaragua,Granada of Andalucía in Spain,Waterbody of Mairie De Bujumbura in Burundi"
+Question: What is northeast of Hisaria of Plovdiv in Bulgaria and shares borders with it?,Karlovo of Plovdiv in Bulgaria
+Question: What is north of Si Somdet of Roi Et in Thailand and shares borders with it?,"Mueang Maha Sarakham of Maha Sarakham in Thailand,Mueang Roi Et of Roi Et in Thailand"
+Question: What is northeast of Lelesti of Gorj in Romania and shares borders with it?,Stanesti of Giurgiu in Romania
+Question: What is west of Lamu West of Lamu in Kenya and shares borders with it?,"Ijara of Garissa in Kenya,Garsen of Tana River in Kenya"
+Question: What is east of Merahna of Souk-Ahras in Algeria and shares borders with it?,"Haddada of Souk-Ahras in Algeria,Khedara of Souk-Ahras in Algeria,Sidi Fredj of Souk-Ahras in Algeria"
+Question: What is north of Meghri of Syunik in Armenia and shares borders with it?,"Kapan of Syunik in Armenia,Zangilan of East Zangezur Economic Region in Azerbaijan,Ordubad of Nakhchivan Economic Region in Azerbaijan"
+Question: What is in bounding box of Piedade Do Rio Grande of Minas Gerais in Brazil and shares borders with it?,"Andrelândia of Minas Gerais in Brazil,Ibertioga of Minas Gerais in Brazil,Madre De Deus De Minas of Minas Gerais in Brazil,Santa Rita De Ibitipoca of Minas Gerais in Brazil,Santana Do Garambéu of Minas Gerais in Brazil,São João Del Rei of Minas Gerais in Brazil"
+Question: What is southwest of Ferraguig of Mascara in Algeria and shares borders with it?,"El Mamounia of Mascara in Algeria,Hacine of Mascara in Algeria"
+Question: What is south of Hartiesti of Arges in Romania and shares borders with it?,"Vulturesti of Arges in Romania,Candesti of Botosani in Romania,Voinesti of Dambovita in Romania"
+Question: What is west of Wejherowski of Pomorskie in Poland and shares borders with it?,Leborski of Pomorskie in Poland
+Question: What is southwest of El Rosario of Narino in Colombia and shares borders with it?,"Jesus De Otoro of Intibuca in Honduras,Masaguara of Intibuca in Honduras"
+Question: What is south of Rahbat of Batna in Algeria and shares borders with it?,"Ras El Aioun of Batna in Algeria,Talkhemt of Batna in Algeria"
+Question: What is southwest of Pervomaiskyi of Mykolaivska in Ukraine and shares borders with it?,"Berezivskyi of Odeska in Ukraine,Podilskyi of Odeska in Ukraine"
+Question: What is southeast of San Antonio of Jujuy in Argentina and shares borders with it?,"San Jeronimo of Antioquia in Colombia,San Nicolas of Copan in Honduras"
+Question: What is northeast of Quilombo of Santa Catarina in Brazil and shares borders with it?,São Domingos of Cacheu in Guinea-Bissau
+Question: What is northeast of Buxar of Bihar in India and shares borders with it?,Ballia of Uttar Pradesh in India
+Question: What is southeast of Cabaceiras Do Paraguaçu of Bahia in Brazil and shares borders with it?,Cruz Das Almas of Bahia in Brazil
+Question: What is northwest of Warners Bay - Boolaroo of New South Wales in Australia and shares borders with it?,Bolton Point - Teralba of New South Wales in Australia
+Question: What is northeast of Kidricevo of Podravska in Slovenia and shares borders with it?,Hajdina of Podravska in Slovenia
+Question: What is east of Liverpool - East of New South Wales in Australia and shares borders with it?,"Chipping Norton - Moorebank of New South Wales in Australia,Warwick Farm of New South Wales in Australia"
+Question: What is east of Worcester of Maryland in United States of America and shares borders with it?,Sussex of Delaware in United States of America
+Question: What is in bounding box of Celendin of Cajamarca in Peru and shares borders with it?,"Chachapoyas of Amazonas in Peru,Luya of Amazonas in Peru,Cajamarca of Tolima in Colombia,Chota of Cajamarca in Peru,Hualgayoc of Cajamarca in Peru,San Marcos of Sucre in Colombia,Bolivar of Cochabamba in Bolivia (Plurinational State of)"
+Question: What is northwest of Tlalnepantla De Baz of México in Mexico and shares borders with it?,"Gustavo A Madero of Ciudad De México in Mexico,Atizapán De Zaragoza of México in Mexico,Cuautitlán Izcalli of México in Mexico,Tultitlán of México in Mexico"
+Question: What is southeast of Suharau of Botosani in Romania and shares borders with it?,George Enescu of Botosani in Romania
+Question: What is east of Arthur of Nebraska in United States of America and shares borders with it?,"Hooker of Nebraska in United States of America,Keith of Nebraska in United States of America,Mcpherson of Kansas in United States of America"
+Question: What is northeast of Lockleys of South Australia in Australia and shares borders with it?,Richmond (Sa) of South Australia in Australia
+Question: What is west of Sarakhs of Razavi Khorasan in Iran (Islamic Republic Of) and shares borders with it?,"Kalat of Razavi Khorasan in Iran (Islamic Republic Of),Mashhad of Razavi Khorasan in Iran (Islamic Republic Of),Torbat-E-Jam of Razavi Khorasan in Iran (Islamic Republic Of)"
+Question: What is east of Worcester of Maryland in United States of America and shares borders with it?,"Middlesex of Ontario in Canada,Norfolk of Massachusetts in United States of America,Hillsborough of Florida in United States of America,Providence of Rhode Island in United States of America"
+Question: What is northwest of Brookton of Western Australia in Australia and shares borders with it?,Ashendon - Lesley of Western Australia in Australia
+Question: What is southeast of Soltanieh of Zanjan in Iran (Islamic Republic Of) and shares borders with it?,"Qazvin of Qazvin in Iran (Islamic Republic Of),Abhar of Zanjan in Iran (Islamic Republic Of)"
+Question: What is east of Rangárþing Ytra of Suðurland in Iceland and shares borders with it?,"Ásahreppur of Suðurland in Iceland,Skaftárhreppur of Suðurland in Iceland,Skeiða- Og Gnúpverjahreppur of Suðurland in Iceland"
+Question: What is west of Ngari Prefecture of Tibet Autonomous Region in China and shares borders with it?,"Hotan Prefecture of Xinjiang Uygur Autonomous Region in China,Kinnaur of Himachal Pradesh in India,Lahul  Spiti of Himachal Pradesh in India"
+Question: What is north of Gamagori City of Aichi in Japan and shares borders with it?,"Kota-Cho of Aichi in Japan,Nishio City of Aichi in Japan,Okazaki City of Aichi in Japan,Toyokawa City of Aichi in Japan"
+Question: What is southeast of Peshtera of Pazardzhik in Bulgaria and shares borders with it?,"Batak of Pazardzhik in Bulgaria,Bratsigovo of Pazardzhik in Bulgaria"
+Question: What is northwest of Vi-2  East CanjeECBerb of East Berbice-Corentyne in Guyana and shares borders with it?,Vi-1 East BerbiceWCanje of East Berbice-Corentyne in Guyana
+Question: What is northwest of Tokunoshima-Cho of Kagoshima in Japan and shares borders with it?,Amagi-Cho of Kagoshima in Japan
+Question: What is north of Bocono of Trujillo in Venezuela (Bolivarian Republic Of) and shares borders with it?,"Carache of Trujillo in Venezuela (Bolivarian Republic Of),Juan Vicente Campo Elias of Trujillo in Venezuela (Bolivarian Republic Of),Pampan of Trujillo in Venezuela (Bolivarian Republic Of)"
+Question: What is southwest of Kabo of Kano in Nigeria and shares borders with it?,"Karaye of Kano in Nigeria,Kiru of Kano in Nigeria"
+Question: What is west of Greer of Oklahoma in United States of America and shares borders with it?,"Beckham of Oklahoma in United States of America,Harmon of Oklahoma in United States of America"
+Question: What is north of Brusturi of Bihor in Romania and shares borders with it?,"Draganesti of Bihor in Romania,Boroaia of Suceava in Romania"
+Question: What is north of Kingman of Kansas in United States of America and shares borders with it?,"Pratt of Kansas in United States of America,Reno of Kansas in United States of America,Sedgwick of Colorado in United States of America"
+Question: What is northwest of Sidi Abdelmoumene of Mascara in Algeria and shares borders with it?,"Moctadouz of Mascara in Algeria,Fornaka of Mostaganem in Algeria"
+Question: What is north of Mataquescuintla of Jalapa in Guatemala and shares borders with it?,"San Antonio La Paz of El Progreso in Guatemala,Sanarate of El Progreso in Guatemala,Palencia of Castilla y León in Spain,Jalapa of Jalapa in Guatemala"
+Question: What is southeast of Salgotarjani Jaras of Nograd in Hungary and shares borders with it?,Petervasarai Jaras of Heves in Hungary
+Question: What is in bounding box of Marshall of Alabama in United States of America and shares borders with it?,"Benton of Arkansas in United States of America,Desoto of Florida in United States of America,Lafayette of Arkansas in United States of America,Tate of Mississippi in United States of America,Union of Gros Islet in Saint Lucia,Fayette of Alabama in United States of America,Shelby of Alabama in United States of America"
+Question: What is west of Bom Jardim of Maranhão in Brazil and shares borders with it?,"Açailândia of Maranhão in Brazil,Itinga Do Maranhão of Maranhão in Brazil"
+Question: What is south of San Salvador El Seco of Puebla in Mexico and shares borders with it?,"General Felipe Ángeles of Puebla in Mexico,San Juan Atenco of Puebla in Mexico"
+Question: What is north of Melhus of Trøndelag - Trööndelage in Norway and shares borders with it?,"Orkland of Trøndelag - Trööndelage in Norway,Selbu of Trøndelag - Trööndelage in Norway,Skaun of Trøndelag - Trööndelage in Norway,Trondheim - Tråante of Trøndelag - Trööndelage in Norway"
+Question: What is northwest of Fuzhou of Fujian Province in China and shares borders with it?,"Nanping of Fujian Province in China,Ningde of Fujian Province in China,Putian of Fujian Province in China,Quanzhou of Fujian Province in China,Sanming of Fujian Province in China"
+Question: What is north of Kayapinar of Diyarbakir in Türkiye and shares borders with it?,"Ergani of Diyarbakir in Türkiye,Yenisehir of Bursa in Türkiye"
+Question: What is northeast of Lycoming of Pennsylvania in United States of America and shares borders with it?,Bradford of Florida in United States of America
+Question: What is southwest of Fratautii Noi of Suceava in Romania and shares borders with it?,Galanesti of Suceava in Romania
+Question: What is northwest of Santa Bárbara of Bahia in Brazil and shares borders with it?,Chicacao of Suchitepéquez in Guatemala
+Question: What is west of Vitória Do Xingu of Pará in Brazil and shares borders with it?,"Altamira of Pará in Brazil,Brasil Novo of Pará in Brazil,Porto De Moz of Pará in Brazil"
+Question: What is south of Santa Cruz Da Esperança of São Paulo in Brazil and shares borders with it?,"Cajuru of São Paulo in Brazil,São Simão of Goiás in Brazil,Serra Azul of São Paulo in Brazil"
+Question: What is south of Djerem of Adamaoua in Cameroon and shares borders with it?,"Mayo-Banyo of Adamaoua in Cameroon,Mbéré of Adamaoua in Cameroon,Mbam-Et-Kim of Centre in Cameroon,Lom-Et-Djerem of Est in Cameroon"
+Question: What is southeast of St Remy Estate of Soufriere in Saint Lucia and shares borders with it?,"Raveneau of Choiseul in Saint Lucia,Victoria of New Brunswick  Nouveau-Brunswick in Canada"
+Question: What is in bounding box of Sarkoy of Tekirdag in Türkiye and shares borders with it?,"Gelibolu of Canakkale in Türkiye,Malkara of Tekirdag in Türkiye,Suleymanpasa of Tekirdag in Türkiye"
+Question: What is east of Narvik of Nordland - Nordlánnda in Norway and shares borders with it?,"Hábmer - Hamarøy of Nordland - Nordlánnda in Norway,Bardu of Troms - Romsa - Tromssa in Norway,Gällivare of Norrbotten in Sweden,Kiruna of Norrbotten in Sweden"
+Question: What is northeast of Tlemcen of Tlemcen in Algeria and shares borders with it?,"Ain Fezza of Tlemcen in Algeria,Chetouane of Tlemcen in Algeria"
+Question: What is east of Heet of Al-Anbar in Iraq and shares borders with it?,"Al-Ramadi of Al-Anbar in Iraq,Al-Rutba of Al-Anbar in Iraq,Balad of Salah Al-Din in Iraq,Beygee of Salah Al-Din in Iraq,Samarra of Salah Al-Din in Iraq"
+Question: What is west of Borovan of Vratsa in Bulgaria and shares borders with it?,"Hairedin of Vratsa in Bulgaria,Krivodol of Vratsa in Bulgaria,Vratsa of Vratsa in Bulgaria"
+Question: What is northeast of Ocean Reef of Western Australia in Australia and shares borders with it?,"Currambine - Kinross of Western Australia in Australia,Heathridge - Connolly of Western Australia in Australia"
+Question: What is southeast of Mutum of Minas Gerais in Brazil and shares borders with it?,Brejetuba of Espírito Santo in Brazil
+Question: What is northwest of Dong Xuan of Phu Yen in Viet Nam and shares borders with it?,"Ia Pa of Gia Lai in Viet Nam,Kong Chro of Gia Lai in Viet Nam"
+Question: What is northwest of X-2 ToraniBulletwood of Upper Demerara-Berbice in Guyana and shares borders with it?,X-1 Right Bank Essequibo of Upper Demerara-Berbice in Guyana
+Question: What is southwest of Beauharnois-Salaberry of Quebec  Québec in Canada and shares borders with it?,"Le Haut-Saint-Laurent of Quebec  Québec in Canada,Waterbody of Mairie De Bujumbura in Burundi"
+Question: What is south of Aljustrel of Beja in Portugal and shares borders with it?,"Beja of Beja in Portugal,Castro Verde of Beja in Portugal,Ourique of Beja in Portugal,Santiago Do Cacém of Setúbal in Portugal"
+Question: What is west of Sangeru of Prahova in Romania and shares borders with it?,"Apostolache of Prahova in Romania,Chiojdeanca of Prahova in Romania,Salcia of Mehedinti in Romania,Tataru of Prahova in Romania"
+Question: What is southwest of Tapiraí of Minas Gerais in Brazil and shares borders with it?,Medeiros of Minas Gerais in Brazil
+Question: What is west of Saltinho of Santa Catarina in Brazil and shares borders with it?,"Piracicaba of São Paulo in Brazil,Tietê of São Paulo in Brazil"
+Question: What is north of Garagoa of Boyaca in Colombia and shares borders with it?,"Chinavita of Boyaca in Colombia,Miraflores of Boyaca in Colombia,Pachavita of Boyaca in Colombia"
+Question: What is north of NA382 of Colonia in Uruguay and shares borders with it?,"NA139 of Colonia in Uruguay,NA125 of Soriano in Uruguay"
+Question: What is southwest of Dorna-Arini of Suceava in Romania and shares borders with it?,Saru Dornei of Suceava in Romania
+Question: What is southwest of Hisarcik of Kutahya in Türkiye and shares borders with it?,Simav of Kutahya in Türkiye
+Question: What is southeast of Yalova of Yalova in Türkiye and shares borders with it?,Orhangazi of Bursa in Türkiye
+Question: What is north of Ploscuteni of Vrancea in Romania and shares borders with it?,"Adjud of Vrancea in Romania,Corbita of Vrancea in Romania,Homocea of Vrancea in Romania,Tanasoaia of Vrancea in Romania"
+Question: What is in bounding box of Noda City of Chiba in Japan and shares borders with it?,"Kashiwa City of Chiba in Japan,Nagareyama City of Chiba in Japan,Bando City of Ibaraki in Japan,Goka-Machi of Ibaraki in Japan,Joso City of Ibaraki in Japan,Moriya City of Ibaraki in Japan,Sakai-Machi of Ibaraki in Japan,Kasukabe City of Saitama in Japan,Matsubushi-Machi of Saitama in Japan,Satte City of Saitama in Japan,Sugito-Machi of Saitama in Japan,Yoshikawa City of Saitama in Japan"
+Question: What is southeast of Ouargla of Ouargla in Algeria and shares borders with it?,"Ain Beida of Ouargla in Algeria,Rouissat of Ouargla in Algeria"
+Question: What is southeast of Mopa-Muro of Kogi in Nigeria and shares borders with it?,"Ijumu of Kogi in Nigeria,KabbaBunu of Kogi in Nigeria"
+Question: What is south of Jendouba Nord of Jendouba in Tunisia and shares borders with it?,"Bou Salem of Jendouba in Tunisia,Ghardimaou of Jendouba in Tunisia,Jendouba of Jendouba in Tunisia,Oued Meliz of Jendouba in Tunisia"
+Question: What is southeast of Diéma of Kayes in Mali and shares borders with it?,"Kolokani of Koulikoro in Mali,Nara of Koulikoro in Mali"
+Question: What is north of Kharkivskyi of Kharkivska in Ukraine and shares borders with it?,"Belgorod of Central Federal District in Russian Federation,Bohodukhivskyi of Kharkivska in Ukraine,Chuhuivskyi of Kharkivska in Ukraine"
+Question: What is in bounding box of Uruachi of Chihuahua in Mexico and shares borders with it?,"Chínipas of Chihuahua in Mexico,Guazapares of Chihuahua in Mexico,Maguarichi of Chihuahua in Mexico,Moris of Chihuahua in Mexico,Ocampo of Chihuahua in Mexico,Alamos of Sonora in Mexico,Quiriego of Sonora in Mexico,Rosario of Santa Fe in Argentina"
+Question: What is east of Dordogne of Nouvelle-Aquitaine in France and shares borders with it?,"Corrèze of Nouvelle-Aquitaine in France,Haute-Vienne of Nouvelle-Aquitaine in France,Lot of Occitanie in France"
+Question: What is east of Huitzuco De Los Figueroa of Guerrero in Mexico and shares borders with it?,"Atenango Del Río of Guerrero in Mexico,Copalillo of Guerrero in Mexico,Tlaquiltenango of Morelos in Mexico,Jolalpan of Puebla in Mexico"
+Question: What is northeast of Covarachia of Boyaca in Colombia and shares borders with it?,Capitanejo of Santander in Colombia
+Question: What is east of Nanded of Maharashtra in India and shares borders with it?,"Yavatmal of Maharashtra in India,Adilabad of Telangana in India,Kamareddy of Telangana in India,Nirmal of Telangana in India,Nizamabad of Telangana in India"
+Question: What is southwest of Tanjung Jabung Timur of Jambi in Indonesia and shares borders with it?,"Muaro Jambi of Jambi in Indonesia,Tanjung Jabung Barat of Jambi in Indonesia,Banyu Asin of Sumatera Selatan in Indonesia"
+Question: What is in bounding box of Leipzig of Sachsen in Germany and shares borders with it?,"Leipzig -Urban of Sachsen in Germany,Mittelsachsen of Sachsen in Germany,Nordsachsen of Sachsen in Germany,Burgenlandkreis of Sachsen-Anhalt in Germany,Saalekreis of Sachsen-Anhalt in Germany,Altenburger Land of Thüringen in Germany"
+Question: What is east of Obuse-Machi of Nagano in Japan and shares borders with it?,"Nakano City of Nagano in Japan,Suzaki City of Nagano in Japan,Takayama-Mura of Gunma in Japan"
+Question: What is in bounding box of Harrison of Indiana in United States of America and shares borders with it?,"Crawford of Arkansas in United States of America,Floyd of Georgia in United States of America,Washington of Alabama in United States of America,Hardin of Illinois in United States of America,Jefferson of Alabama in United States of America,Meade of Kansas in United States of America"
+Question: What is east of Grass Street of Castries in Saint Lucia and shares borders with it?,"City of Castries in Saint Lucia,Leslie Land of Castries in Saint Lucia,Waterworks of Castries in Saint Lucia"
+Question: What is north of Lucala of Cuanza Norte in Angola and shares borders with it?,"Banga of Cuanza Norte in Angola,Golungo Alto of Cuanza Norte in Angola,Ngonguembo of Cuanza Norte in Angola,Samba Cajú of Cuanza Norte in Angola"
+Question: What is in bounding box of Namasigue of Choluteca in Honduras and shares borders with it?,"Choluteca of Choluteca in Honduras,El Corpus of Choluteca in Honduras,El Triunfo of Guayas in Ecuador,Santa Ana De Yusguare of Choluteca in Honduras"
+Question: What is east of Varjão of Goiás in Brazil and shares borders with it?,"Aragoiânia of Goiás in Brazil,Guapó of Goiás in Brazil,Hidrolândia of Ceará in Brazil,Mairipotaba of Goiás in Brazil"
+Question: What is southeast of Santana Do Jacaré of Minas Gerais in Brazil and shares borders with it?,"Perdões of Minas Gerais in Brazil,Santo Antônio Do Amparo of Minas Gerais in Brazil"
+Question: What is east of Clear Island Waters of Queensland in Australia and shares borders with it?,"Broadbeach Waters of Queensland in Australia,Mermaid Waters of Queensland in Australia,Robina - East of Queensland in Australia"
+Question: What is north of Žilina of Žilinský kraj in Slovakia and shares borders with it?,"Bytča of Žilinský kraj in Slovakia,Čadca of Žilinský kraj in Slovakia,Kysucké Nové Mesto of Žilinský kraj in Slovakia"
+Question: What is northeast of Bihoro-Cho of Hokkaido in Japan and shares borders with it?,"Koshimizu-Cho of Hokkaido in Japan,Ozora-Cho of Hokkaido in Japan"
+Question: What is west of Afuá of Pará in Brazil and shares borders with it?,"Macapá of Amapá in Brazil,Mazagão of Amapá in Brazil,Santana of Amapá in Brazil,Gurupá of Pará in Brazil"
+Question: What is southeast of Tazewell of Illinois in United States of America and shares borders with it?,"Logan of Arkansas in United States of America,Mclean of Illinois in United States of America"
+Question: What is northeast of Igbo-Eze South of Enugu in Nigeria and shares borders with it?,"Igbo-Eze North of Enugu in Nigeria,Olamaboro of Kogi in Nigeria"
+Question: What is north of Nam Tu Liem of Ha Noi in Viet Nam and shares borders with it?,"Bac Tu Liem of Ha Noi in Viet Nam,Cau Giay of Ha Noi in Viet Nam,Hoai Duc of Ha Noi in Viet Nam"
+Question: What is north of La Caldera of Salta in Argentina and shares borders with it?,"El Carmen of Jujuy in Argentina,San Antonio of Jujuy in Argentina,Rosario De Lerma of Salta in Argentina"
+Question: What is southwest of Tala Hamza of Bejaia in Algeria and shares borders with it?,Amizour of Bejaia in Algeria
+Question: What is northwest of Owdweyne of Togdheer in Somalia and shares borders with it?,"Berbera of Woqooyi Galbeed in Somalia,Hargeysa of Woqooyi Galbeed in Somalia"
+Question: What is southeast of Pomabamba of Ancash in Peru and shares borders with it?,"Mariscal Luzuriaga of Ancash in Peru,Marañon of Huanuco in Peru"
+Question: What is west of Cap Haïtien of Nord in Haiti and shares borders with it?,Acul-Du-Nord of Nord in Haiti
+Question: What is west of Santa Isabel of Goiás in Brazil and shares borders with it?,"Villamaria of Caldas in Colombia,Salento of Quindio in Colombia,Pereira of Risaralda in Colombia,Santa Rosa De Cabal of Risaralda in Colombia"
+Question: What is south of Rewari of Haryana in India and shares borders with it?,"Mahendragarh of Haryana in India,Mewat of Haryana in India,Alwar of Rajasthan in India"
+Question: What is in bounding box of El Viejo of Chinandega in Nicaragua and shares borders with it?,"Chinandega of Chinandega in Nicaragua,El Realejo of Chinandega in Nicaragua,Puerto Morazan of Chinandega in Nicaragua"
+Question: What is northeast of Oued Taourira of Sidi Bel Abbes in Algeria and shares borders with it?,Tafissour of Sidi Bel Abbes in Algeria
+Question: What is east of Kelibia of Nabeul in Tunisia and shares borders with it?,Hammam El Guezaz of Nabeul in Tunisia
+Question: What is south of Makouda of Tizi Ouzou in Algeria and shares borders with it?,"Ait Aissa Mimoun of Tizi Ouzou in Algeria,Sidi Naamane of Medea in Algeria"
+Question: What is north of Franklin of Alabama in United States of America and shares borders with it?,"Adams of Colorado in United States of America,Grant of Arkansas in United States of America,Whitman of Washington in United States of America"
+Question: What is northwest of Coqueiral of Minas Gerais in Brazil and shares borders with it?,"Aguanil of Minas Gerais in Brazil,Boa Esperança of Espírito Santo in Brazil"
+Question: What is in bounding box of Aba North of Abia in Nigeria and shares borders with it?,"Aba South of Abia in Nigeria,Obioma Ngwa of Abia in Nigeria,Osisioma Ngwa of Abia in Nigeria,Ugwunagbo of Abia in Nigeria"
+Question: What is west of Atsaphangthong District of Savannakhet in Lao Peoples Democratic Republic and shares borders with it?,"Atsaphone District of Savannakhet in Lao Peoples Democratic Republic,Champhone District of Savannakhet in Lao Peoples Democratic Republic,Outhoomphone District of Savannakhet in Lao Peoples Democratic Republic"
+Question: What is northwest of Kiambu of Kiambu in Kenya and shares borders with it?,Githunguri of Kiambu in Kenya
+Question: What is northeast of Sarichioi of Tulcea in Romania and shares borders with it?,Murighiol of Tulcea in Romania
+Question: What is southeast of Cacuso of Malanje in Angola and shares borders with it?,Mussende of Cuanza Sul in Angola
+Question: What is east of Sucupira Do Riachão of Maranhão in Brazil and shares borders with it?,"Barão De Grajaú of Maranhão in Brazil,Lagoa Do Mato of Maranhão in Brazil,São Francisco Do Maranhão of Maranhão in Brazil"
+Question: What is south of Água Grande of São Tomé in Sao Tome And Principe and shares borders with it?,Mé-Zóchi of São Tomé in Sao Tome And Principe
+Question: What is southwest of Sanpetru De Campie of Mures in Romania and shares borders with it?,Mihesu De Campie of Mures in Romania
+Question: What is southwest of Liangshan Yi Autonomous Prefecture of Sichuan Province in China and shares borders with it?,Lijiang of Yunnan Province in China
+Question: What is in bounding box of Yonago City of Tottori in Japan and shares borders with it?,"Yasugi City of Shimane in Japan,Daisen-Cho of Tottori in Japan,Hiezu-Son of Tottori in Japan,Houki-Cho of Tottori in Japan,Nanbu-Cho of Aomori in Japan,Sakaiminato City of Tottori in Japan"
+Question: What is north of Ayni District of Sughd Region in Tajikistan and shares borders with it?,"Bakhmal of Dzhizak in Uzbekistan,Zaamin of Dzhizak in Uzbekistan,Devashtich District of Sughd Region in Tajikistan,Kuhistoni Mastchoh District of Sughd Region in Tajikistan,Panjakent District of Sughd Region in Tajikistan,Shahriston District of Sughd Region in Tajikistan"
+Question: What is south of Southampton of Southampton in Bermuda and shares borders with it?,"Gates of North Carolina in United States of America,Hertford of North Carolina in United States of America,Northampton of North Carolina in United States of America"
+Question: What is north of Toongabbie - West of New South Wales in Australia and shares borders with it?,"Lalor Park - Kings Langley of New South Wales in Australia,Seven Hills - Prospect of New South Wales in Australia,Toongabbie - Constitution Hill of New South Wales in Australia"
+Question: What is northeast of Morbi of Gujarat in India and shares borders with it?,"Kachchh of Gujarat in India,Surendranagar of Gujarat in India"
+Question: What is north of Okura-Mura of Yamagata in Japan and shares borders with it?,"Funagata-Machi of Yamagata in Japan,Shinjo City of Yamagata in Japan,Shonai-Machi of Yamagata in Japan,Tozawa-Mura of Yamagata in Japan"
+Question: What is northwest of Cumberland of Nova Scotia  Nouvelle-Écosse in Canada and shares borders with it?,"Westmorland And Furness of England in United Kingdom of Great Britain and Northern Ireland,Dumfries And Galloway of Scotland in United Kingdom of Great Britain and Northern Ireland,Scottish Borders of Scotland in United Kingdom of Great Britain and Northern Ireland"
+Question: What is south of Oprisor of Mehedinti in Romania and shares borders with it?,"Plenita of Dolj in Romania,Branistea of Bistrita-Nasaud in Romania,Darvari of Mehedinti in Romania"
+Question: What is east of Zarumilla of Tumbes in Peru and shares borders with it?,"Arenillas of El Oro in Ecuador,Huaquillas of El Oro in Ecuador,Las Lajas of El Oro in Ecuador,Santa Rosa of Rio Grande Do Sul in Brazil,Puyango of Loja in Ecuador"
+Question: What is southwest of Lower Subansiri of Arunachal Pradesh in Arunachal Pradesh and shares borders with it?,Papumpare of Arunachal Pradesh in Arunachal Pradesh
+Question: What is northwest of Brejinho of Pernambuco in Brazil and shares borders with it?,"Lagoa De Pedras of Rio Grande Do Norte in Brazil,Monte Alegre of Pará in Brazil"
+Question: What is northeast of Talagante of Región Metropolitana De Santiago in Chile and shares borders with it?,Santiago of Rio Grande Do Sul in Brazil
+Question: What is northeast of Ocotepec of Chiapas in Mexico and shares borders with it?,"Chapultenango of Chiapas in Mexico,Tapalapa of Chiapas in Mexico"
+Question: What is southwest of General Obligado of Santa Fe in Argentina and shares borders with it?,"San Javier of Córdoba in Argentina,Vera of Mato Grosso in Brazil"
+Question: What is west of MonchyVieux SucreicCareffe of Gros Islet in Saint Lucia and shares borders with it?,"MonchyCareffe of Gros Islet in Saint Lucia,MonchyVieux Sucreic of Gros Islet in Saint Lucia,MonchyVieux SucreicBois DIne of Gros Islet in Saint Lucia"
+Question: What is west of Karlsborg of Västra Götaland in Sweden and shares borders with it?,"Gullspång of Västra Götaland in Sweden,Hjo of Västra Götaland in Sweden,Tibro of Västra Götaland in Sweden,Töreboda of Västra Götaland in Sweden"
+Question: What is southeast of Balan of Harghita in Romania and shares borders with it?,Sandominic of Harghita in Romania
+Question: What is north of Mihail Kogalniceanu of Constanta in Romania and shares borders with it?,"Cogealac of Constanta in Romania,Corbu of Constanta in Romania,Nicolae Balcescu of Bacau in Romania,Sacele of Brasov in Romania,Targusor of Constanta in Romania"
+Question: What is southeast of Moghrar of Naama in Algeria and shares borders with it?,Beni Ounif of Bechar in Algeria
+Question: What is east of Gympie - South of Queensland in Australia and shares borders with it?,"Gympie - North of Queensland in Australia,Gympie Surrounds of Queensland in Australia"
+Question: What is west of Ainabkoi of Uasin Gishu in Kenya and shares borders with it?,"Kapseret of Uasin Gishu in Kenya,Kesses of Uasin Gishu in Kenya,Moiben of Uasin Gishu in Kenya"
+Question: What is west of Fujinomiya City of Shizuoka in Japan and shares borders with it?,"Shimizu-Ku of Shizuoka in Japan,Minobu-Cho of Yamanashi in Japan,Nanbu-Cho of Aomori in Japan"
+Question: What is southeast of Santo Tirso of Porto in Portugal and shares borders with it?,Lousada of Porto in Portugal
+Question: What is east of Nova Mamoré of Rondônia in Brazil and shares borders with it?,"Buritis of Minas Gerais in Brazil,Campo Novo De Rondônia of Rondônia in Brazil,Guajará-Mirim of Rondônia in Brazil,Porto Velho of Rondônia in Brazil"
+Question: What is in bounding box of Diogo De Vasconcelos of Minas Gerais in Brazil and shares borders with it?,"Acaiaca of Minas Gerais in Brazil,Guaraciaba of Minas Gerais in Brazil,Mariana of Minas Gerais in Brazil,Piranga of Minas Gerais in Brazil"
+Question: What is southwest of Kasena Nankana East of Upper East in Ghana and shares borders with it?,"Builsa North of Upper East in Ghana,Builsa South of Upper East in Ghana,Kasena Nankana West of Upper East in Ghana"
+Question: What is southeast of Douradina of Mato Grosso Do Sul in Brazil and shares borders with it?,Dourados of Mato Grosso Do Sul in Brazil
+Question: What is northwest of Cuité of Paraíba in Brazil and shares borders with it?,"Picuí of Paraíba in Brazil,Coronel Ezequiel of Rio Grande Do Norte in Brazil,Jaçanã of Rio Grande Do Norte in Brazil"
+Question: What is northwest of Kahmard of Bamyan in Afghanistan and shares borders with it?,Dara-E-Suf-E-Bala of Samangan in Afghanistan
+Question: What is northeast of Vibo Valentia of Calabria in Italy and shares borders with it?,Catanzaro of Calabria in Italy
+Question: What is south of Meurthe-Et-Moselle of Grand Est in France and shares borders with it?,"Bas-Rhin of Grand Est in France,Meuse of Grand Est in France,Vosges of Grand Est in France"
+Question: What is north of Cajamarca of Tolima in Colombia and shares borders with it?,"Celendin of Cajamarca in Peru,Hualgayoc of Cajamarca in Peru"
+Question: What is north of Ilu Aba Bora of Oromia in Ethiopia and shares borders with it?,"Buno Bedele of Oromia in Ethiopia,Jimma of Oromia in Ethiopia,Kelem Wellega of Oromia in Ethiopia,West Wellega of Oromia in Ethiopia"
+Question: What is south of Phu Xuyen of Ha Noi in Viet Nam and shares borders with it?,"Duy Tien of Ha Nam in Viet Nam,Ung Hoa of Ha Noi in Viet Nam"
+Question: What is north of Teocelo of Veracruz De Ignacio De La Llave in Mexico and shares borders with it?,"Coatepec of Puebla in Mexico,Ixhuacán De Los Reyes of Veracruz De Ignacio De La Llave in Mexico,Xico of Veracruz De Ignacio De La Llave in Mexico"
+Question: What is south of Zgharta of North in Lebanon and shares borders with it?,"Bcharre of North in Lebanon,El Koura of North in Lebanon"
+Question: What is southeast of Allende of Chihuahua in Mexico and shares borders with it?,"Coronado of Chihuahua in Mexico,Jiménez of Santiago Del Estero in Argentina"
+Question: What is east of Beni Suef Center of Beni Suef in Egypt and shares borders with it?,"Bani Swayf City of Beni Suef in Egypt,Nasir of Beni Suef in Egypt,Zemam Out of Alexandria in Egypt"
+Question: What is in bounding box of Chamoli of Uttarakhand in India and shares borders with it?,"Ngari Prefecture of Tibet Autonomous Region in China,Almora of Uttarakhand in India,Bageshwar of Uttarakhand in India,Pauri Garhwal of Uttarakhand in India,Pithoragarh of Uttarakhand in India,Rudraprayag of Uttarakhand in India,Uttarkashi of Uttarakhand in India"
+Question: What is southwest of Ruda Slaska of Śląskie in Poland and shares borders with it?,"Gliwicki of Śląskie in Poland,Mikolowski of Śląskie in Poland"
+Question: What is in bounding box of Cerete of Cordoba in Colombia and shares borders with it?,"Cienaga De Oro of Cordoba in Colombia,Monteria of Cordoba in Colombia,San Carlos of Mendoza in Argentina,San Pelayo of Cordoba in Colombia"
+Question: What is north of Brastavatu of Olt in Romania and shares borders with it?,"Bucinisu of Olt in Romania,Gradinile of Olt in Romania,Rusanesti of Olt in Romania,Studina of Olt in Romania"
+Question: What is east of Narainpur of Chhattisgarh in India and shares borders with it?,"Kondagaon of Chhattisgarh in India,Uttar Bastar Kanker of Chhattisgarh in India"
+Question: What is east of Midori-Ku of Aichi in Japan and shares borders with it?,"Aoba-Ku of Kanagawa in Japan,Asahi-Ku of Kanagawa in Japan,Chuo-Ku of Chiba in Japan,Hodogaya-Ku of Kanagawa in Japan,Kanagawa-Ku of Kanagawa in Japan,Kohoku-Ku of Kanagawa in Japan,Seya-Ku of Kanagawa in Japan,Tsuzuki-Ku of Kanagawa in Japan,Hachioji City of Tokyo in Japan,Machida City of Tokyo in Japan"
+Question: What is east of Ulugnar of Andizhan in Uzbekistan and shares borders with it?,"Balikchi of Andizhan in Uzbekistan,Boz of Andizhan in Uzbekistan"
+Question: What is east of Florida of Santa Cruz in Bolivia (Plurinational State of) and shares borders with it?,"Rioblanco of Tolima in Colombia,Pradera of Valle Del Cauca in Colombia"
+Question: What is south of Chinu of Cordoba in Colombia and shares borders with it?,"Cienaga De Oro of Cordoba in Colombia,Sahagun of Cordoba in Colombia,Caimito of Sucre in Colombia,La Union of Antioquia in Colombia,San Benito Abad of Sucre in Colombia"
+Question: What is west of Meskiana of Oum El Bouaghi in Algeria and shares borders with it?,"Dhalaa of Oum El Bouaghi in Algeria,El Djezia of Oum El Bouaghi in Algeria,Rehia of Oum El Bouaghi in Algeria,Gourigueur of Tebessa in Algeria"
+Question: What is northeast of Bien Hoa of Dong Nai in Viet Nam and shares borders with it?,"Trang Bom of Dong Nai in Viet Nam,Vinh Cuu of Dong Nai in Viet Nam"
+Question: What is in bounding box of Río Cuarto of Córdoba in Argentina and shares borders with it?,"Calamuchita of Córdoba in Argentina,General Roca of Córdoba in Argentina,Juárez Celman of Córdoba in Argentina,Presidente Roque Sáenz Peña of Córdoba in Argentina,Tercero Arriba of Córdoba in Argentina,Chacabuco of Buenos Aires in Argentina,General Pedernera of San Luis in Argentina"
+Question: What is northeast of Kota Lubuklinggau of Sumatera Selatan in Indonesia and shares borders with it?,Musi Rawas of Sumatera Selatan in Indonesia
+Question: What is north of Paranaíta of Mato Grosso in Brazil and shares borders with it?,"Apiacás of Mato Grosso in Brazil,Jacareacanga of Pará in Brazil"
+Question: What is southwest of Satara of Maharashtra in India and shares borders with it?,"Pune of Maharashtra in India,Ratnagiri of Maharashtra in India,Raygad of Maharashtra in India,Sangli of Maharashtra in India"
+Question: What is south of Monastir of Monastir in Tunisia and shares borders with it?,"Bembla of Monastir in Tunisia,Ksibet El Mediouni of Monastir in Tunisia"
+Question: What is northeast of Crawford of Arkansas in United States of America and shares borders with it?,Bibb of Alabama in United States of America
+Question: What is northwest of Los Lagos of Neuquén in Argentina and shares borders with it?,"Osorno of Región De Los Lagos in Chile,Ranco of Región De Los Ríos in Chile"
+Question: What is southwest of Gogrial West of Warrap in South Sudan and shares borders with it?,Jur River of Western Bahr El Ghazal in South Sudan
+Question: What is southeast of Unguriu of Buzau in Romania and shares borders with it?,"Berca of Buzau in Romania,Vernesti of Buzau in Romania"
+Question: What is northeast of Gorontalo of Gorontalo in Indonesia and shares borders with it?,Gorontalo Utara of Gorontalo in Indonesia
+Question: What is southwest of Monbetsu City of Hokkaido in Japan and shares borders with it?,"Engaru-Machi of Hokkaido in Japan,Takinoue-Cho of Hokkaido in Japan"
+Question: What is west of Tokai City of Aichi in Japan and shares borders with it?,"Chita City of Aichi in Japan,Minato-Ku of Aichi in Japan"
+Question: What is southeast of Guce of Giresun in Türkiye and shares borders with it?,"Alucra of Giresun in Türkiye,Kurtun of Gumushane in Türkiye"
+Question: What is north of Waterbody of Mairie De Bujumbura in Burundi and shares borders with it?,"Bodenseekreis of Baden-Württemberg in Germany,Konstanz of Baden-Württemberg in Germany,Bodenseekreis of Baden-Württemberg in Germany,Lindau (Bodensee) of Bayern in Germany,Waterbody of Mairie De Bujumbura in Burundi"
+Question: What is west of Djedeliane of Kasserine in Tunisia and shares borders with it?,"El Ayoun of Kasserine in Tunisia,Thala of Kasserine in Tunisia"
+Question: What is north of Bolnisi of Kvemo Kartli in Georgia and shares borders with it?,"Dmanisi of Kvemo Kartli in Georgia,Marneuli of Kvemo Kartli in Georgia,Tetritsqaro of Kvemo Kartli in Georgia"
+Question: What is northeast of Webster of Georgia in United States of America and shares borders with it?,Columbia of Arkansas in United States of America
+Question: What is north of Guamo of Tolima in Colombia and shares borders with it?,"San Luis of Antioquia in Colombia,Suarez of Cauca in Colombia"
+Question: What is southeast of Mozonte of Nueva Segovia in Nicaragua and shares borders with it?,"Telpaneca of Madriz in Nicaragua,Totogalpa of Madriz in Nicaragua"
+Question: What is west of Salford of England in United Kingdom of Great Britain and Northern Ireland and shares borders with it?,"Bolton of England in United Kingdom of Great Britain and Northern Ireland,Warrington of England in United Kingdom of Great Britain and Northern Ireland,Wigan of England in United Kingdom of Great Britain and Northern Ireland"
+Question: What is in bounding box of Bom Jesus Da Serra of Bahia in Brazil and shares borders with it?,"Anagé of Bahia in Brazil,Boa Nova of Bahia in Brazil,Caetanos of Bahia in Brazil,Mirante of Bahia in Brazil,Poções of Bahia in Brazil"
+Question: What is northwest of Anáhuac of Nuevo León in Mexico and shares borders with it?,Juárez of Chiapas in Mexico
+Question: What is west of Gogne of Gash Barka in Eritrea and shares borders with it?,"Dige of Gash Barka in Eritrea,Forto of Gash Barka in Eritrea,Haykota of Gash Barka in Eritrea,Lalay Gash of Gash Barka in Eritrea"
+Question: What is east of Al Khafji of Eastern Region in Saudi Arabia and shares borders with it?,"Al Jubayl of Eastern Region in Saudi Arabia,Al Nuayriyah of Eastern Region in Saudi Arabia"
+Question: What is northwest of Uzhhorodskyi of Zakarpatska in Ukraine and shares borders with it?,Snina of Prešovský kraj in Slovakia
+Question: What is west of Uenohara City of Yamanashi in Japan and shares borders with it?,"Doshi-Mura of Yamanashi in Japan,Kosuge-Mura of Yamanashi in Japan,Otsuki City of Yamanashi in Japan,Tsuru City of Yamanashi in Japan"
+Question: What is southeast of Hizan of Bitlis in Türkiye and shares borders with it?,"Pervari of Siirt in Türkiye,Bahcesaray of Van in Türkiye"
+Question: What is southwest of Jilotzingo of México in Mexico and shares borders with it?,"Otzolotepec of México in Mexico,Xonacatlán of México in Mexico"
+Question: What is east of Bolongongo of Cuanza Norte in Angola and shares borders with it?,"Ambaca of Cuanza Norte in Angola,Banga of Cuanza Norte in Angola,Quiculungo of Cuanza Norte in Angola"
+Question: What is west of Capela of Alagoas in Brazil and shares borders with it?,"Aquidabã of Sergipe in Brazil,Cumbe of Sergipe in Brazil,Nossa Senhora Das Dores of Sergipe in Brazil,Siriri of Sergipe in Brazil"
+Question: What is northeast of Hankha of Chai Nat in Thailand and shares borders with it?,Mueang Chai Nat of Chai Nat in Thailand
+Question: What is east of Bodoquena of Mato Grosso Do Sul in Brazil and shares borders with it?,"Bonito of Bahia in Brazil,Corumbá of Mato Grosso Do Sul in Brazil,Miranda of Mato Grosso Do Sul in Brazil"
+Question: What is east of Omura City of Nagasaki in Japan and shares borders with it?,"Isahaya City of Nagasaki in Japan,Kashima City of Ibaraki in Japan,Tara-Cho of Saga in Japan,Ureshino City of Saga in Japan"
+Question: What is north of Alvorada DOeste of Rondônia in Brazil and shares borders with it?,"Governador Jorge Teixeira of Rondônia in Brazil,Mirante Da Serra of Rondônia in Brazil,Presidente Médici of Maranhão in Brazil,São Miguel Do Guaporé of Rondônia in Brazil,Urupá of Rondônia in Brazil"
+Question: What is northeast of Unirea of Alba in Romania and shares borders with it?,"Caraula of Dolj in Romania,Plenita of Dolj in Romania"
+Question: What is southeast of Ain of Auvergne-Rhône-Alpes in France and shares borders with it?,"Isère of Auvergne-Rhône-Alpes in France,Savoie of Auvergne-Rhône-Alpes in France"
+Question: What is northwest of Sveitarfélagið Árborg of Suðurland in Iceland and shares borders with it?,Sveitarfélagið Ölfus of Suðurland in Iceland
+Question: What is southwest of Iberville of Louisiana in United States of America and shares borders with it?,Iberia of Louisiana in United States of America
+Question: What is southwest of Oki-Machi of Fukuoka in Japan and shares borders with it?,"Okawa City of Fukuoka in Japan,Yanagawa City of Fukuoka in Japan"
+Question: What is southwest of Darling Heights of Queensland in Australia and shares borders with it?,Cambooya - Wyreema of Queensland in Australia
+Question: What is north of Buhigwe of Kigoma in United Republic of Tanzania and shares borders with it?,"Kayogoro of Makamba in Burundi,Kasulu of Kigoma in United Republic of Tanzania"
+Question: What is south of Montgomery of Alabama in United States of America and shares borders with it?,"Bond of Illinois in United States of America,Fayette of Alabama in United States of America,Macoupin of Illinois in United States of America,Madison of Alabama in United States of America"
+Question: What is northeast of Al Mansura of Aden in Yemen and shares borders with it?,"Ash Shaikh Outhman of Aden in Yemen,Dar Sad of Aden in Yemen,Khur Maksar of Aden in Yemen"
+Question: What is in bounding box of Kerinci of Jambi in Indonesia and shares borders with it?,"Mukomuko of Bengkulu in Indonesia,Bungo of Uíge in Angola,Kota Sungai Penuh of Jambi in Indonesia,Merangin of Jambi in Indonesia,Dharmasraya of Sumatera Barat in Indonesia,Pesisir Selatan of Sumatera Barat in Indonesia,Solok Selatan of Sumatera Barat in Indonesia"
+Question: What is northwest of Coolangatta of Queensland in Australia and shares borders with it?,"Tweed Heads of New South Wales in Australia,Currumbin - Tugun of Queensland in Australia"
+Question: What is southeast of Cranbourne North - East of Victoria in Australia and shares borders with it?,Clyde North - North of Victoria in Australia
+Question: What is in bounding box of Chinavita of Boyaca in Colombia and shares borders with it?,"Garagoa of Boyaca in Colombia,Miraflores of Boyaca in Colombia,Pachavita of Boyaca in Colombia,Ramiriqui of Boyaca in Colombia,Tibana of Boyaca in Colombia,Umbita of Boyaca in Colombia,Zetaquira of Boyaca in Colombia"
+Question: What is southwest of Taguasco of Sancti Spíritus in Cuba and shares borders with it?,Sancti Spíritus of Sancti Spíritus in Cuba
+Question: What is northeast of Pachalum of Quiché in Guatemala and shares borders with it?,"Cubulco of Baja Verapaz in Guatemala,Granados of Baja Verapaz in Guatemala"
+Question: What is south of Gros-Morne of La Trinité in Martinique and shares borders with it?,Gonaïves of Artibonite in Haiti
+Question: What is southeast of Villa De Cos of Zacatecas in Mexico and shares borders with it?,"Santo Domingo of Antioquia in Colombia,Villa De Ramos of San Luis Potosí in Mexico"
+Question: What is east of NA337 of Maldonado in Uruguay and shares borders with it?,"NA321 of Maldonado in Uruguay,NA523 of Maldonado in Uruguay"
+Question: What is in bounding box of Minami-Ku of Aichi in Japan and shares borders with it?,"Aikawa-Machi of Kanagawa in Japan,Atsugi City of Kanagawa in Japan,Chuo-Ku of Chiba in Japan,Hodogaya-Ku of Kanagawa in Japan,Isogo-Ku of Kanagawa in Japan,Konan-Ku of Kanagawa in Japan,Naka-Ku of Aichi in Japan,Nishi-Ku of Aichi in Japan,Totsuka-Ku of Kanagawa in Japan,Yamato City of Kanagawa in Japan,Zama City of Kanagawa in Japan,Machida City of Tokyo in Japan"
+Question: What is southwest of Erval Velho of Santa Catarina in Brazil and shares borders with it?,Campos Novos of Santa Catarina in Brazil
+Question: What is north of Oarja of Arges in Romania and shares borders with it?,"Bradu of Arges in Romania,Cateasca of Arges in Romania"
+Question: What is south of Austral - Greendale of New South Wales in Australia and shares borders with it?,"Cobbitty - Bringelly of New South Wales in Australia,Leppington - Catherine Field of New South Wales in Australia,The Oaks - Oakdale of New South Wales in Australia,Warragamba - Silverdale of New South Wales in Australia"
+Question: What is northeast of Heliodora of Minas Gerais in Brazil and shares borders with it?,"Lambari of Minas Gerais in Brazil,São Gonçalo Do Sapucaí of Minas Gerais in Brazil"
+Question: What is east of Salvaterra of Pará in Brazil and shares borders with it?,"Colares of Pará in Brazil,Soure of Pará in Brazil"
+Question: What is north of Maimine of Debub in Eritrea and shares borders with it?,"Adi Quala of Debub in Eritrea,Areza of Debub in Eritrea,Emni Haili of Debub in Eritrea,Molqi of Gash Barka in Eritrea,North Western of Tigray in Ethiopia"
+Question: What is in bounding box of Machacalis of Minas Gerais in Brazil and shares borders with it?,"Águas Formosas of Minas Gerais in Brazil,Bertópolis of Minas Gerais in Brazil,Crisólita of Minas Gerais in Brazil,Fronteira Dos Vales of Minas Gerais in Brazil,Santa Helena De Minas of Minas Gerais in Brazil,Umburatiba of Minas Gerais in Brazil"
+Question: What is northeast of Prado of Bahia in Brazil and shares borders with it?,"Dolores of Colorado in United States of America,Villarrica of Tolima in Colombia"
+Question: What is northwest of Bashkortostan of Volga Federal District in Russian Federation and shares borders with it?,"Perm of Volga Federal District in Russian Federation,Tatarstan of Volga Federal District in Russian Federation,Udmurt of Volga Federal District in Russian Federation"
+Question: What is northwest of Žabari of Braničevski in Serbia and shares borders with it?,"Požarevac of Braničevski in Serbia,Velika Plana of Podunavski in Serbia"
+Question: What is west of Yovon District of Khatlon Region in Tajikistan and shares borders with it?,"Rudaki District of Districts Of Republican Subordination in Tajikistan,ADzhami District of Khatlon Region in Tajikistan,Khuroson District of Khatlon Region in Tajikistan"
+Question: What is northeast of La Magdalena Tlatlauquitepec of Puebla in Mexico and shares borders with it?,"Huehuetlán El Grande of Puebla in Mexico,San Juan Atzompa of Puebla in Mexico"
+Question: What is north of Matsubara City of Osaka in Japan and shares borders with it?,"Higashisumiyoshi-Ku of Osaka in Japan,Hirano-Ku of Osaka in Japan,Kita-Ku of Aichi in Japan,Sumiyoshi-Ku of Osaka in Japan,Yao City of Osaka in Japan"
+Question: What is east of Borborema of Paraíba in Brazil and shares borders with it?,"Bananeiras of Paraíba in Brazil,Pirpirituba of Paraíba in Brazil"
+Question: What is southwest of Hingoli of Maharashtra in India and shares borders with it?,Parbhani of Maharashtra in India
+Question: What is southwest of Concepcion Del Sur of Santa Barbara in Honduras and shares borders with it?,San Francisco De Ojuera of Santa Barbara in Honduras
+Question: What is east of Momostenango of Totonicapán in Guatemala and shares borders with it?,"Huehuetenango of Huehuetenango in Guatemala,Sacapulas of Quiché in Guatemala,San Pedro Jocopilas of Quiché in Guatemala,Santa Lucía La Reforma of Totonicapán in Guatemala,Santa María Chiquimula of Totonicapán in Guatemala"
+Question: What is southeast of Karlsruhe -Urban of Baden-Württemberg in Germany and shares borders with it?,"Enzkreis of Baden-Württemberg in Germany,Karlsruhe of Baden-Württemberg in Germany"
+Question: What is east of Minami-Arupusu City of Yamanashi in Japan and shares borders with it?,"Chuo City of Yamanashi in Japan,Hokuto City of Hokkaido in Japan,Ichikawamisato-Cho of Yamanashi in Japan,Kai City of Yamanashi in Japan,Nirasaki City of Yamanashi in Japan,Showa-Cho of Yamanashi in Japan"
+Question: What is northwest of Gursu of Bursa in Türkiye and shares borders with it?,"Gemlik of Bursa in Türkiye,Osmangazi of Bursa in Türkiye"
+Question: What is northeast of Cabaceiras of Paraíba in Brazil and shares borders with it?,Boa Vista of Paraíba in Brazil
+Question: What is northeast of Auchenflower of Queensland in Australia and shares borders with it?,Paddington - Milton of Queensland in Australia
+Question: What is north of Amami City of Kagoshima in Japan and shares borders with it?,Tatsugo-Cho of Kagoshima in Japan
+Question: What is east of Tlacolulan of Veracruz De Ignacio De La Llave in Mexico and shares borders with it?,"Coacoatzintla of Veracruz De Ignacio De La Llave in Mexico,Jilotepec of México in Mexico,Tenochtitlán of Veracruz De Ignacio De La Llave in Mexico,Tonayán of Veracruz De Ignacio De La Llave in Mexico"
+Question: What is southwest of Sukhirin of Narathiwat in Thailand and shares borders with it?,Ulu Perak of Perak in Malaysia
+Question: What is southwest of Krong Pinang of Yala in Thailand and shares borders with it?,"Bannang Sata of Yala in Thailand,Yaha of Yala in Thailand"
+Question: What is south of Malu Mare of Dolj in Romania and shares borders with it?,"Cosoveni of Dolj in Romania,Ghindeni of Dolj in Romania,Podari of Dolj in Romania,Tuglui of Dolj in Romania"
+Question: What is west of Suginami-Ku of Tokyo in Japan and shares borders with it?,"Mitaka City of Tokyo in Japan,Musashino City of Tokyo in Japan,Nerima-Ku of Tokyo in Japan"
+Question: What is southeast of Royal Park - Hendon - Albert Park of South Australia in Australia and shares borders with it?,"Beverley of South Australia in Australia,Woodville - Cheltenham of South Australia in Australia"
+Question: What is south of Palandoken of Erzurum in Türkiye and shares borders with it?,"Askale of Erzurum in Türkiye,Cat of Erzurum in Türkiye,Tekman of Erzurum in Türkiye"
+Question: What is east of Miragoâne of Nippes in Haiti and shares borders with it?,"Léogâne of Ouest in Haiti,Bainet of Sud-Est in Haiti"
+Question: What is northeast of Gofa of Snnp in Ethiopia and shares borders with it?,Dawuro of South West Ethiopia in Ethiopia
+Question: What is south of Morne Lastic of Soufriere in Saint Lucia and shares borders with it?,"Anse Chastanet of Soufriere in Saint Lucia,La Haut of Laborie in Saint Lucia"
+Question: What is south of Oudalan of Sahel in Burkina Faso and shares borders with it?,"Séno of Sahel in Burkina Faso,Soum of Sahel in Burkina Faso"
+Question: What is east of Chuo-Ku of Chiba in Japan and shares borders with it?,"Hakata-Ku of Fukuoka in Japan,Minami-Ku of Aichi in Japan"
+Question: What is in bounding box of Mahabubnagar of Telangana in India and shares borders with it?,"Nagarkurnool of Telangana in India,Narayanpet of Telangana in India,Rangareddy of Telangana in India,Vikarabad of Telangana in India,Wanaparthy of Telangana in India"
+Question: What is southeast of Passa E Fica of Rio Grande Do Norte in Brazil and shares borders with it?,"Tacima of Paraíba in Brazil,Nova Cruz of Rio Grande Do Norte in Brazil"
+Question: What is southwest of Guédiawaye of Dakar in Senegal and shares borders with it?,Dakar of Dakar in Senegal
+Question: What is north of Castelo Branco of Castelo Branco in Portugal and shares borders with it?,"Cáceres of Mato Grosso in Brazil,Fundão of Espírito Santo in Brazil,Idanha-A-Nova of Castelo Branco in Portugal"
