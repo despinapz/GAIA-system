@@ -1,0 +1,4 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+tr_arag_hdt_1_llama3_1_prominent.csv,498,71,427,0.1426,0.1426,0.8574
+tr_arag_hdt_2_llama3_1_prominent.csv,490,112,378,0.2286,0.2286,0.7714
+tr_arag_hdt_0_llama3_1_prominent.csv,29,3,26,0.1034,0.1034,0.8966

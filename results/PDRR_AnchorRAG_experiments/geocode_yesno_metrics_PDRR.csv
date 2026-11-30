@@ -1,0 +1,4 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+tr_pdrr_cdt_0_geocode_prominent.csv,0.704,0.7972,0.704,0.6788,106,246,4,144
+tr_pdrr_cdt_1_geocode_prominent.csv,0.5512,0.7635,0.5512,0.4381,25,244,0,219
+tr_pdrr_cdt_2_geocode_prominent.csv,0.5062,0.6516,0.5062,0.3505,4,240,1,237

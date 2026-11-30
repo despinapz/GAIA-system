@@ -1,0 +1,4 @@
+file_name,mean_jaccard,mean_precision,mean_recall,mean_f1_score
+results_level1_RAGqwen2_5_directex.csv,0.2909,0.452,0.3245,0.3516
+results_level0_RAGqwen2_5_directex.csv,0.5569,0.773,0.6016,0.6408
+results_level2_RAGqwen2_5_directex.csv,0.1778,0.31,0.2124,0.2278

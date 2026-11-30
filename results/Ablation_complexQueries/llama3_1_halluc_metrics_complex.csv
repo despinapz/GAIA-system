@@ -1,0 +1,7 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+results_level0_COMPLEXllama3_1_PLAIN_halluc.csv,10,1,9,0.1,0.1,0.9
+results_level0_COMPLEXllama3_1_GAIA_halluc.csv,10,10,0,1.0,1.0,0.0
+results_level1_COMPLEXllama3_1_PLAIN_halluc.csv,10,0,10,0.0,0.0,1.0
+results_level1_COMPLEXllama3_1_GAIA_halluc.csv,10,10,0,1.0,1.0,0.0
+results_level2_COMPLEXllama3_1_PLAIN_halluc.csv,10,0,10,0.0,0.0,1.0
+results_level2_COMPLEXllama3_1_GAIA_halluc.csv,10,10,0,1.0,1.0,0.0

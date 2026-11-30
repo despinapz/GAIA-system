@@ -1,0 +1,4 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+results_level2_RAGllama3_1_yesno.csv,0.7365,0.8274,0.7365,0.7169,114,241,0,127
+results_level1_RAGllama3_1_yesno.csv,0.7971,0.8529,0.7971,0.7888,146,243,1,98
+results_level0_RAGllama3_1_yesno.csv,0.842,0.8758,0.842,0.8384,173,248,2,77

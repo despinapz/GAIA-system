@@ -1,0 +1,4 @@
+file_name,mean_jaccard,mean_precision,mean_recall,mean_f1_score
+tr_pdrr_det_2_qwen_prominent.csv,0.2415,0.3691,0.2567,0.2822
+tr_pdrr_det_0_qwen_prominent.csv,0.5526,0.7624,0.579,0.6204
+tr_pdrr_det_1_qwen_prominent.csv,0.3665,0.5242,0.3884,0.4182

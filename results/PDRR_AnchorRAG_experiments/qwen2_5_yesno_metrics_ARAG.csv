@@ -1,0 +1,4 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+tr_arag_cdt_2_qwen_prominent.csv,0.6411,0.7911,0.6411,0.588,68,241,0,173
+tr_arag_cdt_1_qwen_prominent.csv,0.748,0.8288,0.748,0.7314,122,243,1,122
+tr_arag_cdt_0_qwen_prominent.csv,0.892,0.907,0.892,0.891,199,247,3,51

@@ -1,0 +1,4 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+tr_pdrr_hdt_1_qwen_prominent.csv,498,169,329,0.3394,0.3394,0.6606
+tr_pdrr_hdt_0_qwen_prominent.csv,29,6,23,0.2069,0.2069,0.7931
+tr_pdrr_hdt_2_qwen_prominent.csv,490,171,319,0.349,0.349,0.651

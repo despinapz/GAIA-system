@@ -1,0 +1,4 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+results_level2_RAGllama3_1_halluc.csv,490,77,413,0.1571,0.1571,0.8429
+results_level0_RAGllama3_1_halluc.csv,29,21,8,0.7241,0.7241,0.2759
+results_level1_RAGllama3_1_halluc.csv,498,210,288,0.4217,0.4217,0.5783

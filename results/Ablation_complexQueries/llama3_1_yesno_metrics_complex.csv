@@ -1,0 +1,7 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+results_level0_COMPLEXllama3_1_PLAIN_yesno.csv,0.8,0.8571,0.8,0.7917,5,3,2,0
+results_level0_COMPLEXllama3_1_GAIA_yesno.csv,1.0,1.0,1.0,1.0,5,5,0,0
+results_level1_COMPLEXllama3_1_PLAIN_yesno.csv,1.0,1.0,1.0,1.0,5,5,0,0
+results_level1_COMPLEXllama3_1_GAIA_yesno.csv,1.0,1.0,1.0,1.0,5,5,0,0
+results_level2_COMPLEXllama3_1_PLAIN_yesno.csv,1.0,1.0,1.0,1.0,5,5,0,0
+results_level2_COMPLEXllama3_1_GAIA_yesno.csv,1.0,1.0,1.0,1.0,5,5,0,0

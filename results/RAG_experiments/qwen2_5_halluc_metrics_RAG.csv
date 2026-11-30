@@ -1,0 +1,4 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+results_level0_RAGqwen2_5_halluc.csv,29,22,7,0.7586,0.7586,0.2414
+results_level1_RAGqwen2_5_halluc.csv,498,400,98,0.8032,0.8032,0.1968
+results_level2_RAGqwen2_5_halluc.csv,490,221,269,0.451,0.451,0.549

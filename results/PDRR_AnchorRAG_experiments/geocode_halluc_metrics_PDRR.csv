@@ -1,0 +1,4 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+tr_pdrr_hdt_1_geocode_prominent.csv,498,231,267,0.4639,0.4639,0.5361
+tr_pdrr_hdt_2_geocode_prominent.csv,490,254,236,0.5184,0.5184,0.4816
+tr_pdrr_hdt_0_geocode_prominent.csv,29,13,16,0.4483,0.4483,0.5517

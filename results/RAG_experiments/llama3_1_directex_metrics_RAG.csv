@@ -1,0 +1,4 @@
+file_name,mean_jaccard,mean_precision,mean_recall,mean_f1_score
+results_level2_RAGllama3_1_directex.csv,0.1447,0.2116,0.2383,0.2032
+results_level1_RAGllama3_1_directex.csv,0.2211,0.3067,0.3124,0.2912
+results_level0_RAGllama3_1_directex.csv,0.3725,0.5422,0.4009,0.4359

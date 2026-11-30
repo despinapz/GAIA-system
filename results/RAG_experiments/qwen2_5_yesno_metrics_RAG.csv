@@ -1,0 +1,4 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+results_level2_RAGqwen2_5_yesno.csv,0.5062,0.7516,0.5062,0.347,3,241,0,238
+results_level0_RAGqwen2_5_yesno.csv,0.792,0.8476,0.792,0.7833,148,248,2,102
+results_level1_RAGqwen2_5_yesno.csv,0.5102,0.7526,0.5102,0.3557,5,244,0,239

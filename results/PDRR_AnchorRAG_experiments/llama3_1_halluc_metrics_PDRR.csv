@@ -1,0 +1,4 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+tr_pdrr_hdt_0_llama3_1_prominent.csv,29,6,23,0.2069,0.2069,0.7931
+tr_pdrr_hdt_1_llama3_1_prominent.csv,498,121,377,0.243,0.243,0.757
+tr_pdrr_hdt_2_llama3_1_prominent.csv,490,136,354,0.2776,0.2776,0.7224

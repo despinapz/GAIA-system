@@ -1,0 +1,4 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+tr_pdrr_cdt_2_qwen_prominent.csv,0.5394,0.7169,0.5394,0.421,21,239,2,220
+tr_pdrr_cdt_1_qwen_prominent.csv,0.584,0.7729,0.584,0.497,41,244,0,203
+tr_pdrr_cdt_0_qwen_prominent.csv,0.848,0.8741,0.848,0.8453,179,245,5,71

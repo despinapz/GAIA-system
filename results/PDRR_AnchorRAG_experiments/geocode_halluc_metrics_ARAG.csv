@@ -1,0 +1,4 @@
+File Name,Total Samples,True Negatives (Clean),False Positives (Hallucinations),Accuracy,Specificity,False Positive Rate
+tr_arag_hdt_1_geocode_prominent.csv,498,130,368,0.261,0.261,0.739
+tr_arag_hdt_2_geocode_prominent.csv,490,144,346,0.2939,0.2939,0.7061
+tr_arag_hdt_0_geocode_prominent.csv,29,5,24,0.1724,0.1724,0.8276

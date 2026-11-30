@@ -1,0 +1,4 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+tr_arag_cdt_2_geocode_prominent.csv,0.6162,0.4125,0.4108,0.4116,147,150,91,92
+tr_arag_cdt_0_geocode_prominent.csv,0.784,0.8002,0.784,0.7811,225,167,83,25
+tr_arag_cdt_1_geocode_prominent.csv,0.7213,0.3663,0.3607,0.3618,193,159,81,50

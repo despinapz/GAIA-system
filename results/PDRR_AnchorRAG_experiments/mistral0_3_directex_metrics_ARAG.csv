@@ -1,0 +1,4 @@
+file_name,mean_jaccard,mean_precision,mean_recall,mean_f1_score
+tr_arag_det_0_mistral0_3_prominent.csv,0.3776,0.5926,0.4344,0.4604
+tr_arag_det_1_mistral0_3_prominent.csv,0.1672,0.2787,0.2079,0.2132
+tr_arag_det_2_mistral0_3_prominent.csv,0.1235,0.1822,0.1565,0.1505

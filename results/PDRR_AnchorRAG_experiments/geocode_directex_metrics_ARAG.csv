@@ -1,0 +1,4 @@
+file_name,mean_jaccard,mean_precision,mean_recall,mean_f1_score
+tr_arag_det_2_geocode_prominent.csv,0.1015,0.186,0.1149,0.1295
+tr_arag_det_1_geocode_prominent.csv,0.1073,0.2084,0.1154,0.138
+tr_arag_det_0_geocode_prominent.csv,0.1473,0.2643,0.1629,0.1836

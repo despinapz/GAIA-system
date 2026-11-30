@@ -1,0 +1,4 @@
+file_name,accuracy,macro_precision,macro_recall,macro_f1,correct_yes (TP),correct_no (TN),wrong_yes (FP),wrong_no (FN)
+tr_arag_cdt_1_llama3_1_prominent.csv,0.8832,0.8993,0.8832,0.882,191,240,4,53
+tr_arag_cdt_2_llama3_1_prominent.csv,0.888,0.9054,0.888,0.8867,189,239,2,52
+tr_arag_cdt_0_llama3_1_prominent.csv,0.91,0.9148,0.91,0.9097,214,241,9,36

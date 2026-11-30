@@ -1,0 +1,4 @@
+file_name,mean_jaccard,mean_precision,mean_recall,mean_f1_score
+tr_pdrr_det_0_geocode_prominent.csv,0.0823,0.1248,0.0876,0.0952
+tr_pdrr_det_1_geocode_prominent.csv,0.0718,0.1279,0.0767,0.0885
+tr_pdrr_det_2_geocode_prominent.csv,0.0586,0.1185,0.0656,0.0754

@@ -1,0 +1,7 @@
+file_name,mean_jaccard,mean_precision,mean_recall,mean_f1_score
+results_level0_COMPLEXllama3_1_PLAIN_directex.csv,0.1372,0.1412,0.2667,0.1642
+results_level0_COMPLEXllama3_1_GAIA_directex.csv,0.8167,0.9167,0.8667,0.8767
+results_level1_COMPLEXllama3_1_PLAIN_directex.csv,0.0865,0.1104,0.25,0.1399
+results_level1_COMPLEXllama3_1_GAIA_directex.csv,0.9667,1.0,0.9667,0.98
+results_level2_COMPLEXllama3_1_PLAIN_directex.csv,0.1125,0.1506,0.275,0.1736
+results_level2_COMPLEXllama3_1_GAIA_directex.csv,0.7088,0.7488,0.95,0.7874
