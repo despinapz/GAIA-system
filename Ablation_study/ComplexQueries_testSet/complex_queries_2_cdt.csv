@@ -1,0 +1,11 @@
+query,truth
+Question: Aaron lives in Nayagarh of Odisha in India and Barbara resides in Anugul of Odisha in India. Are Aaron and Barbara in administrative divisions that share borders?,yes
+Question: Jason traveled to Carson of Texas in United States of America and Lucia resides in Andradina of São Paulo in Brazil. Are Jason and Lucia in administrative divisions that share borders?,no
+Question: Nico is attending a conference in La Gloria of Cesar in Colombia and Raul is visiting Pelaya of Cesar in Colombia. Are Nico and Raul in administrative divisions that share borders?,yes
+Question: Sophia is visiting her grandparents in Tchikala-Tcholohanga of Huambo in Angola and her sister Helen traveled to Bekesi Jaras of Bekes in Hungary. Are the two sisters in administrative divisions that share borders?,no
+Question: Kelly resides in Bals of Iasi in Romania and wants to travel to Shirosato-Machi of Ibaraki in Japan. Do these two administrative divisions share borders?,no
+Question: Is it possible for Erwin to travel from Srinagarindra of Phatthalung in Thailand to Kong Ra of Phatthalung in Thailand by passing shared borders between these two administrative divisions?,yes
+Question: Is it possible for Stephan to walk from Sandefjord of Vestfold in Norway to Serchhip of Mizoram in India by passing shared borders between these two administrative divisions?,no
+Question: Paulina is joining a conference in Xinxiang of Henan Province in China and she wants to have a one day trip to Kaifeng of Henan Province in China. Is it possible to travel there by passing shared borders between these two administrative divisions?,yes 
+Question: The National Environmental Agency is organising a conference in Rieti of Lazio in Italy. Erling resides in Belo Jardim of Pernambuco in Brazil. Is it possible for him to travel to the conference by passing shared borders between these two administrative divisions?,no
+Question: Kristen is a tourist in Góis of Coimbra in Portugal. Is it possible to visit Pedrógão Grande of Leiria in Portugal for a weekly trip by passing shared borders between these two regions?,yes

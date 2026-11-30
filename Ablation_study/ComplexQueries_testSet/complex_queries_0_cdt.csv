@@ -1,0 +1,11 @@
+query,truth
+Question: Aaron lives in Chile and Barbara resides in Argentina. Are Aaron and Barbara in administrative divisions that share borders?,yes
+Question: Jason traveled to Colombia and Lucia resides in Spain. Are Jason and Lucia in administrative divisions that share borders?,no
+Question: Nico is attending a conference in Germany and Raul is visiting Austria. Are Nico and Raul in administrative divisions that share borders?,yes
+Question: Sophia is visiting her grandparents in Sierra Leone and her sister Helen traveled to India. Are the two sisters in administrative divisions that share borders?,no
+Question: Kelly resides in France and wants to travel to Greece. Do these two administrative divisions share borders?,no
+Question: Is it possible for Erwin to travel from Russian Federation to Estonia by passing shared borders between these two administrative divisions?,yes
+Question: Is it possible for Stephan to walk from Paraguay to Poland by passing shared borders between these two administrative divisions?,no
+Question: Paulina is joining a conference in Mozambique and she wants to have a one day trip to South Africa. Is it possible to travel there by passing shared borders between these two administrative divisions?,yes 
+Question: The National Environmental Agency is organising a conference in Norway. Erling resides in Honduras. Is it possible for him to travel to the conference by passing shared borders between these two administrative divisions?,no
+Question: Kristen is a tourist in Costa Rica. Is it possible to visit Panama for a weekly trip by passing shared borders between these two regions?,yes
